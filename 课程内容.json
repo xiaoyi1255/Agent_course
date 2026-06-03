@@ -1,0 +1,249 @@
+{
+  "title": "Python框架",
+  "author": "袁进",
+  "description": "Python后端框架实战课程，以FastAPI为核心，结合SQLAlchemy、Alembic、Pytest等生态工具，从零搭建企业级后端服务。涵盖RESTful API设计、数据库ORM、认证授权(SSO+RBAC)、测试、容器化部署等全链路技能，最终交付一个完整的单点登录+权限管理系统。",
+  "playerPath": "",
+  "resourceUrl": "",
+  "skills": [
+    "FastAPI",
+    "Pydantic",
+    "Uvicorn",
+    "RESTful",
+    "OpenAPI",
+    "Swagger",
+    "SQLAlchemy",
+    "Alembic",
+    "asyncpg",
+    "psycopg2",
+    "PostgreSQL",
+    "Docker",
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "TestClient",
+    "pytest-cov",
+    "unittest.mock",
+    "JWT",
+    "python-jose",
+    "passlib",
+    "bcrypt",
+    "OAuth2",
+    "Authlib",
+    "SSO",
+    "RBAC",
+    "Dependency Injection",
+    "Middleware",
+    "CORS",
+    "WebSocket",
+    "BackgroundTasks",
+    "Celery",
+    "Redis",
+    "pydantic-settings",
+    "python-dotenv",
+    "slowapi",
+    "prometheus-client",
+    "Gunicorn",
+    "Nginx",
+    "GitHub Actions",
+    "Repository Pattern",
+    "Unit of Work",
+    "连接池",
+    "N+1查询优化",
+    "数据迁移",
+    "API版本控制",
+    "测试覆盖率",
+    "集成测试",
+    "Mock测试",
+    "日志系统",
+    "错误处理",
+    "事务管理"
+  ],
+  "type": "录播",
+  "status": "规划中",
+  "catalog": [
+    {
+      "title": "必看导言",
+      "showIndex": true
+    },
+    {
+      "title": "开发环境搭建",
+      "showIndex": true
+    },
+    {
+      "title": "FastAPI初体验",
+      "showIndex": true
+    },
+    {
+      "title": "Pydantic数据模型",
+      "showIndex": true
+    },
+    {
+      "title": "依赖注入系统",
+      "showIndex": true
+    },
+    {
+      "title": "请求与响应处理",
+      "showIndex": true
+    },
+    {
+      "title": "错误处理与异常体系",
+      "showIndex": true
+    },
+    {
+      "title": "中间件与CORS",
+      "showIndex": true
+    },
+    {
+      "title": "SQLAlchemy ORM入门",
+      "showIndex": true
+    },
+    {
+      "title": "数据库会话与会话管理",
+      "showIndex": true
+    },
+    {
+      "title": "Alembic数据库迁移",
+      "showIndex": true
+    },
+    {
+      "title": "数据模型与关系映射",
+      "showIndex": true
+    },
+    {
+      "title": "CRUD与Repository模式",
+      "showIndex": true
+    },
+    {
+      "title": "事务管理与连接池",
+      "showIndex": true
+    },
+    {
+      "title": "查询优化与N+1问题",
+      "showIndex": true
+    },
+    {
+      "title": "密码哈希与用户模型设计",
+      "showIndex": true
+    },
+    {
+      "title": "JWT认证实现",
+      "showIndex": true
+    },
+    {
+      "title": "OAuth2协议与Authlib集成",
+      "showIndex": true
+    },
+    {
+      "title": "单点登录SSO实现",
+      "showIndex": true
+    },
+    {
+      "title": "RBAC权限系统设计",
+      "showIndex": true
+    },
+    {
+      "title": "动态权限与策略模式",
+      "showIndex": true
+    },
+    {
+      "title": "项目结构与分层架构",
+      "showIndex": true
+    },
+    {
+      "title": "配置管理",
+      "showIndex": true
+    },
+    {
+      "title": "日志系统",
+      "showIndex": true
+    },
+    {
+      "title": "API版本控制",
+      "showIndex": true
+    },
+    {
+      "title": "文件上传与静态文件",
+      "showIndex": true
+    },
+    {
+      "title": "后台任务与Celery",
+      "showIndex": true
+    },
+    {
+      "title": "WebSocket实时通信",
+      "showIndex": true
+    },
+    {
+      "title": "pytest测试基础",
+      "showIndex": true
+    },
+    {
+      "title": "异步测试",
+      "showIndex": true
+    },
+    {
+      "title": "API测试",
+      "showIndex": true
+    },
+    {
+      "title": "Mock与猴补丁",
+      "showIndex": true
+    },
+    {
+      "title": "测试覆盖率",
+      "showIndex": true
+    },
+    {
+      "title": "数据库测试",
+      "showIndex": true
+    },
+    {
+      "title": "Docker容器化",
+      "showIndex": true
+    },
+    {
+      "title": "CI/CD自动化流水线",
+      "showIndex": true
+    },
+    {
+      "title": "性能优化",
+      "showIndex": true
+    },
+    {
+      "title": "安全最佳实践",
+      "showIndex": true
+    },
+    {
+      "title": "接口限流",
+      "showIndex": true
+    },
+    {
+      "title": "服务监控",
+      "showIndex": true
+    },
+    {
+      "title": "综合实战：项目架构设计",
+      "showIndex": true
+    },
+    {
+      "title": "综合实战：用户服务实现",
+      "showIndex": true
+    },
+    {
+      "title": "综合实战：认证服务实现",
+      "showIndex": true
+    },
+    {
+      "title": "综合实战：权限服务实现",
+      "showIndex": true
+    },
+    {
+      "title": "综合实战：API网关实现",
+      "showIndex": true
+    },
+    {
+      "title": "综合实战：测试与部署",
+      "showIndex": true
+    }
+  ]
+}
