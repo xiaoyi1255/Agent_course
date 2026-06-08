@@ -4,12 +4,27 @@
   "description": "PostgreSQL数据库实战课程，从基础到高级，涵盖SQL查询、索引优化、事务与并发控制、备份恢复、性能调优、高可用架构等核心内容。结合Python生态工具，通过项目实战掌握企业级数据库设计与运维能力。",
   "playerPath": "",
   "resourceUrl": "",
-  "skills": ["PostgreSQL", "pgAdmin", "psql"],
+  "skills": [
+    "PostgreSQL",
+    "pgAdmin",
+    "psql",
+    "SQL",
+    "DDL",
+    "主键",
+    "Database",
+    "table",
+    "Column",
+    "Column Type"
+  ],
   "type": "录播",
   "status": "已上架",
   "catalog": [
     {
       "title": "PostgreSQL安装",
+      "showIndex": true
+    },
+    {
+      "title": "DDL",
       "showIndex": true
     }
   ]
