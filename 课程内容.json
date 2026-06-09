@@ -1,20 +1,39 @@
 {
   "title": "数据库",
   "author": "袁进",
-  "description": "PostgreSQL数据库实战课程，从基础到高级，涵盖SQL查询、索引优化、事务与并发控制、备份恢复、性能调优、高可用架构等核心内容。结合Python生态工具，通过项目实战掌握企业级数据库设计与运维能力。",
-  "playerPath": "",
-  "resourceUrl": "",
+  "description": "",
+  "playerPath": "AI大全栈 / 数据库 / 数据库",
+  "resourceUrl": "https://gitee.com/dev-edu/database",
   "skills": [
     "PostgreSQL",
     "pgAdmin",
     "psql",
     "SQL",
     "DDL",
-    "主键",
+    "Primary Key",
     "Database",
     "table",
     "Column",
-    "Column Type"
+    "Column Type",
+    "Foreign Key",
+    "ERD",
+    "INSERT",
+    "SELECT",
+    "UPDATE",
+    "DELETE",
+    "聚合函数",
+    "GROUP BY",
+    "HAVING",
+    "ORDER BY",
+    "LIMIT",
+    "JOIN",
+    "INNER JOIN",
+    "LEFT JOIN",
+    "RIGHT JOIN",
+    "FULL JOIN",
+    "UNION",
+    "UNION ALL",
+    "子查询"
   ],
   "type": "录播",
   "status": "已上架",
@@ -25,6 +44,14 @@
     },
     {
       "title": "DDL",
+      "showIndex": true
+    },
+    {
+      "title": "表间关系",
+      "showIndex": true
+    },
+    {
+      "title": "DML",
       "showIndex": true
     }
   ]
