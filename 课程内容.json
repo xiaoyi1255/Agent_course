@@ -33,7 +33,12 @@
     "FULL JOIN",
     "UNION",
     "UNION ALL",
-    "子查询"
+    "子查询",
+    "事务",
+    "ACID",
+    "事务隔离级别",
+    "索引",
+    "EXPLAIN"
   ],
   "type": "录播",
   "status": "已上架",
@@ -52,6 +57,14 @@
     },
     {
       "title": "DML",
+      "showIndex": true
+    },
+    {
+      "title": "事务",
+      "showIndex": true
+    },
+    {
+      "title": "索引",
       "showIndex": true
     }
   ]
