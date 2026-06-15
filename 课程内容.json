@@ -2,8 +2,8 @@
   "title": "Python框架",
   "author": "袁进",
   "description": "Python后端框架实战课程，以FastAPI为核心，结合SQLAlchemy、Alembic、Pytest等生态工具，从零搭建企业级后端服务。涵盖RESTful API设计、数据库ORM、认证授权(SSO+RBAC)、测试、容器化部署等全链路技能，最终交付一个完整的单点登录+权限管理系统。",
-  "playerPath": "",
-  "resourceUrl": "",
+  "playerPath": "AI大全栈 / Python / Python框架",
+  "resourceUrl": "https://gitee.com/dev-edu/python-framework",
   "skills": [
     "FastAPI",
     "Pydantic",
@@ -11,13 +11,21 @@
     "Starlette",
     "OpenAPI",
     "Swagger",
-    "Redoc"
+    "Redoc",
+    "环境变量",
+    "DTO",
+    "断点调试",
+    "路由"
   ],
   "type": "录播",
   "status": "已上架",
   "catalog": [
     {
       "title": "Web服务框架",
+      "showIndex": true
+    },
+    {
+      "title": "优化包结构",
       "showIndex": true
     }
   ]
