@@ -18,7 +18,10 @@
     "路由",
     "SQLAlchemy",
     "数据库引擎",
-    "连接池"
+    "连接池",
+    "ORM",
+    "Mapping",
+    "Dialect"
   ],
   "type": "录播",
   "status": "已上架",
@@ -33,6 +36,10 @@
     },
     {
       "title": "初识SQLAlchemy",
+      "showIndex": true
+    },
+    {
+      "title": "ORM",
       "showIndex": true
     }
   ]
