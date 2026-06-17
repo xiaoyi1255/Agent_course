@@ -21,7 +21,12 @@
     "连接池",
     "ORM",
     "Mapping",
-    "Dialect"
+    "Dialect",
+    "SQL注入",
+    "SQL表达式",
+    "SQL Session",
+    "事务",
+    "CRUD"
   ],
   "type": "录播",
   "status": "已上架",
@@ -40,6 +45,10 @@
     },
     {
       "title": "ORM",
+      "showIndex": true
+    },
+    {
+      "title": "数据操作",
       "showIndex": true
     }
   ]
