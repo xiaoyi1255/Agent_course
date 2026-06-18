@@ -27,7 +27,8 @@
     "SQL Session",
     "事务",
     "CRUD",
-    "migration"
+    "migration",
+    "三层架构"
   ],
   "type": "录播",
   "status": "已上架",
@@ -54,6 +55,10 @@
     },
     {
       "title": "数据迁移",
+      "showIndex": true
+    },
+    {
+      "title": "业务逻辑",
       "showIndex": true
     }
   ]
