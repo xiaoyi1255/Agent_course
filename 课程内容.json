@@ -26,7 +26,8 @@
     "SQL表达式",
     "SQL Session",
     "事务",
-    "CRUD"
+    "CRUD",
+    "migration"
   ],
   "type": "录播",
   "status": "已上架",
@@ -49,6 +50,10 @@
     },
     {
       "title": "数据操作",
+      "showIndex": true
+    },
+    {
+      "title": "数据迁移",
       "showIndex": true
     }
   ]
