@@ -11,7 +11,11 @@
   "status": "已上架",
   "catalog": [
     {
-      "title": "必看导言",
+      "title": "课程导言",
+      "showIndex": true
+    },
+	{
+      "title": "构建第一个Java应用程序",
       "showIndex": true
     }
   ]
