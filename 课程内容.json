@@ -5,7 +5,11 @@
   "playerPath": "AI大全栈 / Java / Java语言核心精讲",
   "resourceUrl": "gitee.com/dev-edu/java-basic",
   "skills": [
-    "Java环境"
+    "Java环境",
+	"基本类型",
+    "容器类型",
+	"方法",
+	"泛型"
   ],
   "type": "录播",
   "status": "已上架",
@@ -16,6 +20,14 @@
     },
 	{
       "title": "构建第一个Java应用程序",
+      "showIndex": true
+    },
+	{
+      "title": "Java基础语法",
+      "showIndex": true
+    },
+	{
+      "title": "容器",
       "showIndex": true
     }
   ]
