@@ -8,8 +8,7 @@
     "Java环境",
 	"基本类型",
     "容器类型",
-	"方法",
-	"泛型"
+	"方法"
   ],
   "type": "录播",
   "status": "已上架",
@@ -27,7 +26,11 @@
       "showIndex": true
     },
 	{
-      "title": "容器",
+      "title": "容器类型",
+      "showIndex": true
+    },
+	{
+      "title": "方法",
       "showIndex": true
     }
   ]
