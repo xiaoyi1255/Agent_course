@@ -30,7 +30,8 @@
     "migration",
     "三层架构",
     "IoC",
-    "DI 依赖注入"
+    "DI 依赖注入",
+    "统一异常处理"
   ],
   "type": "录播",
   "status": "已上架",
@@ -65,6 +66,10 @@
     },
     {
       "title": "依赖注入",
+      "showIndex": true
+    },
+    {
+      "title": "统一异常处理",
       "showIndex": true
     }
   ]
