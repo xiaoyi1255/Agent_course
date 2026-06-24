@@ -9,7 +9,9 @@
 	"基本类型",
     "容器类型",
 	"方法",
-	"Lambda表达式"
+	"Lambda表达式",
+	"Stream API",
+	"类和对象"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -32,6 +34,18 @@
     },
 	{
       "title": "方法",
+      "showIndex": true
+    },
+	{
+      "title": "Lambda表达式",
+      "showIndex": true
+    },
+	{
+      "title": "Stream API",
+      "showIndex": true
+    },
+	{
+      "title": "类和对象",
       "showIndex": true
     }
   ]
