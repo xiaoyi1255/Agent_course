@@ -48,7 +48,9 @@
     "Mock 模式",
     "测试覆盖率",
     "三层架构演进",
-    "阿里云OSS上传"
+    "阿里云OSS上传",
+    "新功能开发步骤",
+    "FastAPI生命周期"
   ],
   "type": "录播",
   "status": "已上架",
@@ -107,6 +109,10 @@
     },
     {
       "title": "文件上传",
+      "showIndex": true
+    },
+    {
+      "title": "系统设置",
       "showIndex": true
     }
   ]
