@@ -11,7 +11,10 @@
 	"方法",
 	"Lambda表达式",
 	"Stream API",
-	"类和对象"	
+	"类和对象",
+	"封装",
+	"继承",
+	"多态"
   ],
   "type": "录播",
   "status": "已上架",
@@ -46,6 +49,10 @@
     },
 	{
       "title": "类和对象",
+      "showIndex": true
+    },
+	{
+      "title": "封装、继承和多态",
       "showIndex": true
     }
   ]
