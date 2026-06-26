@@ -7,7 +7,8 @@ from app.model.setting import Setting
 from app.model.setting_group import SettingGroup
 from app.schema.setting import (
     SettingGroupResponse,
-    SettingGroupUpdate,
+    SettingUpdateItem,
+    SettingItemResponse,
 )
 from app.service.base import BaseService
 
@@ -171,24 +172,18 @@ class SettingService(BaseService):
         groups = result.unique().scalars().all()
         return [SettingGroupResponse.model_validate(g) for g in groups]
 
-    async def update_by_group(
-        self, group_key: str, data: SettingGroupUpdate
-    ) -> SettingGroupResponse | None:
+    async def update_settings(
+        self, data: list[SettingUpdateItem]
+    ) -> list[SettingItemResponse]:
+        update_map = {item.key: item.value for item in data}
+
         result = await self.db.execute(
-            select(SettingGroup)
-            .options(selectinload(SettingGroup.settings))
-            .where(SettingGroup.key == group_key)
+            select(Setting).where(Setting.key.in_(update_map.keys()))
         )
-        group = result.unique().scalar_one_or_none()
-        if group is None:
-            return None
+        settings = result.unique().scalars().all()
 
-        update_map = {item.key: item.value for item in data.settings}
-
-        for setting in group.settings:
-            if setting.key in update_map:
-                setting.value = update_map[setting.key]
+        for setting in settings:
+            setting.value = update_map[setting.key]
 
         await self.db.flush()
-        await self.db.refresh(group)
-        return SettingGroupResponse.model_validate(group)
+        return [SettingItemResponse.model_validate(s) for s in settings]

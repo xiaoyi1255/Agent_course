@@ -6,10 +6,6 @@ class SettingUpdateItem(BaseModel):
     value: str = Field(description="设置值")
 
 
-class SettingGroupUpdate(BaseModel):
-    settings: list[SettingUpdateItem] = Field(min_length=1, description="要更新的设置列表")
-
-
 class SettingItemResponse(BaseModel):
     key: str
     value: str

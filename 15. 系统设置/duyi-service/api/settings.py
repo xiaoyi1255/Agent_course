@@ -4,8 +4,11 @@ from fastapi import APIRouter, Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import get_db
-from app.exception import NotFoundException
-from app.schema.setting import SettingGroupResponse, SettingGroupUpdate
+from app.schema.setting import (
+    SettingGroupResponse,
+    SettingUpdateItem,
+    SettingItemResponse,
+)
 from app.service.setting_service import SettingService
 
 router = APIRouter(prefix="/api/settings", tags=["系统设置"])
@@ -16,13 +19,9 @@ async def get_settings(db: Annotated[AsyncSession, Depends(get_db)]):
     return await SettingService(db).get_all()
 
 
-@router.put("/{group_key}", response_model=SettingGroupResponse)
+@router.put("", response_model=list[SettingItemResponse])
 async def update_settings(
-    group_key: str,
-    data: SettingGroupUpdate,
+    data: list[SettingUpdateItem],
     db: Annotated[AsyncSession, Depends(get_db)],
 ):
-    result = await SettingService(db).update_by_group(group_key, data)
-    if result is None:
-        raise NotFoundException(message="设置分组不存在")
-    return result
+    return await SettingService(db).update_settings(data)
