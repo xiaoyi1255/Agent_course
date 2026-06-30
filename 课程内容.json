@@ -57,7 +57,8 @@
     "签名",
     "注入当前用户",
     "日志处理",
-    "loguru"
+    "loguru",
+    "模板引擎"
   ],
   "type": "录播",
   "status": "已上架",
@@ -132,6 +133,10 @@
     },
     {
       "title": "日志",
+      "showIndex": true
+    },
+    {
+      "title": "AI导购",
       "showIndex": true
     }
   ]

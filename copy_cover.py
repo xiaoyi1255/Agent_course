@@ -1,7 +1,7 @@
 import os
 import shutil
 
-source_dir = "/Users/yuanjin/工作/课/录播课/AI/Python Framework/18. 日志/duyi-service"
+source_dir = "/Users/yuanjin/工作/课/录播课/AI/Python Framework/19. AI导购/duyi-service"
 
 target_dir = "/Users/yuanjin/工作/课/录播课/AI/duyi-service"
 
