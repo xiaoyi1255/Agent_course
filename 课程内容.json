@@ -58,7 +58,10 @@
     "注入当前用户",
     "日志处理",
     "loguru",
-    "模板引擎"
+    "模板引擎",
+    "流式响应",
+    "WebSocket",
+    "SSE"
   ],
   "type": "录播",
   "status": "已上架",
@@ -137,6 +140,10 @@
     },
     {
       "title": "AI导购",
+      "showIndex": true
+    },
+    {
+      "title": "流式响应",
       "showIndex": true
     }
   ]
