@@ -18,7 +18,9 @@
 	"抽象类",
 	"接口",
 	"包",
-	"异常处理"
+	"异常处理",
+	"反射",
+	"泛型"
   ],
   "type": "录播",
   "status": "已上架",
@@ -69,6 +71,14 @@
     },
 	{
       "title": "异常处理",
+      "showIndex": true
+    },
+	{
+      "title": "反射",
+      "showIndex": true
+    },
+	{
+      "title": "泛型",
       "showIndex": true
     }
   ]
