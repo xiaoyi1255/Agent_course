@@ -61,7 +61,14 @@
     "模板引擎",
     "流式响应",
     "WebSocket",
-    "SSE"
+    "SSE",
+    "企业级生产部署",
+    "Docker",
+    "镜像",
+    "容器",
+    "VPC",
+    "RDS",
+    "ACR"
   ],
   "type": "录播",
   "status": "已上架",
@@ -144,6 +151,14 @@
     },
     {
       "title": "流式响应",
+      "showIndex": true
+    },
+    {
+      "title": "部署-认识Docker",
+      "showIndex": true
+    },
+    {
+      "title": "部署-云资产",
       "showIndex": true
     }
   ]
