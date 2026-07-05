@@ -24,7 +24,12 @@
 	"注解",
 	"枚举",
 	"Record",
-	"断言"
+	"断言",
+	"多线程",
+	"线程状态",
+	"线程生命周期",
+	"线程安全",
+	"锁机制"
   ],
   "type": "录播",
   "status": "已上架",
@@ -91,6 +96,18 @@
     },
 	{
       "title": "Java特性拾遗与精进",
+      "showIndex": true
+    },
+	{
+      "title": "线程基础与创建方式",
+      "showIndex": true
+    },
+	{
+      "title": "线程生命周期与控制方法",
+      "showIndex": true
+    },
+	{
+      "title": "线程安全与锁机制",
       "showIndex": true
     }
   ]
