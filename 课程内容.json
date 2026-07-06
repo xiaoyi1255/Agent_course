@@ -68,7 +68,12 @@
     "容器",
     "VPC",
     "RDS",
-    "ACR"
+    "ACR",
+    "k8s集群",
+    "pod",
+    "ingress",
+    "ACK/ACS",
+    "ALB负载均衡"
   ],
   "type": "录播",
   "status": "已上架",
@@ -159,6 +164,10 @@
     },
     {
       "title": "部署-云资产",
+      "showIndex": true
+    },
+    {
+      "title": "部署-k8s",
       "showIndex": true
     }
   ]
