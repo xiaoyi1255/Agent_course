@@ -4,7 +4,15 @@
   "description": "",
   "playerPath": "AI大全栈 / Python / 数据科学工具包",
   "resourceUrl": "https://gitee.com/dev-edu/ai-core",
-  "skills": ["Jupyter"],
+  "skills": [
+    "Jupyter",
+    "Numpy",
+    "ndarray",
+    "dtype",
+    "shape",
+    "strides",
+    "axis"
+  ],
   "type": "录播",
   "status": "已上架",
   "catalog": [
@@ -14,6 +22,10 @@
     },
     {
       "title": "Jupyter",
+      "showIndex": true
+    },
+    {
+      "title": "Numpy - 核心概念",
       "showIndex": true
     }
   ]
