@@ -4,12 +4,16 @@
   "description": "",
   "playerPath": "AI大全栈 / Python / 数据科学工具包",
   "resourceUrl": "https://gitee.com/dev-edu/ai-core",
-  "skills": [],
+  "skills": ["Jupyter"],
   "type": "录播",
   "status": "已上架",
   "catalog": [
     {
       "title": "课程导言",
+      "showIndex": true
+    },
+    {
+      "title": "Jupyter",
       "showIndex": true
     }
   ]
