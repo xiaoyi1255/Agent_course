@@ -11,7 +11,13 @@
     "dtype",
     "shape",
     "strides",
-    "axis"
+    "axis",
+    "索引",
+    "切片",
+    "变形",
+    "重塑",
+    "统计标准差",
+    "广播"
   ],
   "type": "录播",
   "status": "已上架",
@@ -26,6 +32,10 @@
     },
     {
       "title": "Numpy - 核心概念",
+      "showIndex": true
+    },
+    {
+      "title": "Numpy - 数据操作",
       "showIndex": true
     }
   ]
