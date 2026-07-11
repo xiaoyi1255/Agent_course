@@ -20,7 +20,10 @@
     "广播",
     "Series",
     "DataFrame",
-    "索引"
+    "索引",
+    "数据清洗",
+    "loc",
+    "iloc"
   ],
   "type": "录播",
   "status": "已上架",
@@ -43,6 +46,10 @@
     },
     {
       "title": "Pandas - 数据类型",
+      "showIndex": true
+    },
+    {
+      "title": "Pandas - 数据清洗",
       "showIndex": true
     }
   ]
