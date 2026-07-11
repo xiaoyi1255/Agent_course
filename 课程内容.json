@@ -17,7 +17,10 @@
     "变形",
     "重塑",
     "统计标准差",
-    "广播"
+    "广播",
+    "Series",
+    "DataFrame",
+    "索引"
   ],
   "type": "录播",
   "status": "已上架",
@@ -36,6 +39,10 @@
     },
     {
       "title": "Numpy - 数据操作",
+      "showIndex": true
+    },
+    {
+      "title": "Pandas - 数据类型",
       "showIndex": true
     }
   ]
