@@ -23,7 +23,10 @@
     "索引",
     "数据清洗",
     "loc",
-    "iloc"
+    "iloc",
+    "figure",
+    "Axes",
+    "Artist"
   ],
   "type": "录播",
   "status": "已上架",
@@ -50,6 +53,10 @@
     },
     {
       "title": "Pandas - 数据清洗",
+      "showIndex": true
+    },
+    {
+      "title": "Matplotlib - 核心概念",
       "showIndex": true
     }
   ]
