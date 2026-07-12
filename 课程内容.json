@@ -33,7 +33,11 @@
 	"线程池",
 	"Executor框架",
 	"并发容器",
-	"同步工具类"
+	"同步工具类",
+	"代码工程",
+	"Maven",
+	"POM",
+	"依赖管理"
   ],
   "type": "录播",
   "status": "已上架",
@@ -120,6 +124,18 @@
     },
 	{
       "title": "并发集合与同步工具类",
+      "showIndex": true
+    },
+	{
+      "title": "高级并发与最佳实践",
+      "showIndex": true
+    },
+	{
+      "title": "Maven入门与环境配置",
+      "showIndex": true
+    },
+	{
+      "title": "POM文件与依赖管理",
       "showIndex": true
     }
   ]
