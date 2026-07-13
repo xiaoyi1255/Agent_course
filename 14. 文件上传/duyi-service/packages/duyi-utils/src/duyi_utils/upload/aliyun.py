@@ -24,7 +24,7 @@ class AliyunOSSConfig:
     access_key_secret: str
     bucket_name: str
     endpoint: str
-    dir_strategy: Callable[[str], str] = field(default=date_uuid_strategy)
+    dir_strategy: Callable[[], str] = field(default=date_uuid_strategy)
     expire_seconds: int = 3600
     mime_types: list[str] | None = None
 
