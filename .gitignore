@@ -23,3 +23,6 @@ build/
 
 # db
 .db
+
+# jupyter
+.ipynb_checkpoints
