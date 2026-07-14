@@ -69,6 +69,10 @@
     {
       "title": "Matplotlib - 交互式组件",
       "showIndex": true
+    },
+    {
+      "title": "Seaborn",
+      "showIndex": true
     }
   ]
 }
