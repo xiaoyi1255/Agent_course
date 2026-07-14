@@ -1,0 +1,16 @@
+{
+  "title": "AI核心理解",
+  "author": "袁进",
+  "description": "",
+  "playerPath": "AI大全栈 / AI / Agents底层逻辑",
+  "resourceUrl": "https://gitee.com/dev-edu/ai-core",
+  "skills": ["AI岗位/薪资分布", "AI学习路线"],
+  "type": "录播",
+  "status": "已上架",
+  "catalog": [
+    {
+      "title": "必看导言",
+      "showIndex": true
+    }
+  ]
+}
