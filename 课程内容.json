@@ -28,7 +28,8 @@
     "Axes",
     "Artist",
     "FuncAnimation",
-    "ArtistAnimation"
+    "ArtistAnimation",
+    "交互式组件"
   ],
   "type": "录播",
   "status": "已上架",
@@ -63,6 +64,10 @@
     },
     {
       "title": "Matplotlib - 动画",
+      "showIndex": true
+    },
+    {
+      "title": "Matplotlib - 交互式组件",
       "showIndex": true
     }
   ]
