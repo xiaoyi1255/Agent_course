@@ -37,7 +37,9 @@
 	"代码工程",
 	"Maven",
 	"POM",
-	"依赖管理"
+	"依赖管理",
+	"插件",
+	"多模块"
   ],
   "type": "录播",
   "status": "已上架",
@@ -136,6 +138,14 @@
     },
 	{
       "title": "POM文件与依赖管理",
+      "showIndex": true
+    },
+	{
+      "title": "Maven生命周期与插件体系",
+      "showIndex": true
+    },
+	{
+      "title": "多模块项目管理",
       "showIndex": true
     }
   ]
