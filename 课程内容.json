@@ -29,7 +29,8 @@
     "Artist",
     "FuncAnimation",
     "ArtistAnimation",
-    "交互式组件"
+    "交互式组件",
+    "Seaborn"
   ],
   "type": "录播",
   "status": "已上架",
