@@ -4,12 +4,26 @@
   "description": "",
   "playerPath": "AI大全栈 / AI / Agents底层逻辑",
   "resourceUrl": "https://gitee.com/dev-edu/ai-core",
-  "skills": ["AI岗位/薪资分布", "AI学习路线"],
+  "skills": [
+    "AI岗位/薪资分布",
+    "AI学习路线",
+    "概念理解",
+    "机器学习",
+    "监督学习",
+    "自监督学习",
+    "强化学习",
+    "神经网络",
+    "深度学习"
+  ],
   "type": "录播",
   "status": "已上架",
   "catalog": [
     {
       "title": "必看导言",
+      "showIndex": true
+    },
+    {
+      "title": "AI的分类",
       "showIndex": true
     }
   ]
