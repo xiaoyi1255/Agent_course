@@ -6,6 +6,7 @@ DS_Store
 
 # cache
 __pycache__
+.mypy_cache
 
 # env
 .env
