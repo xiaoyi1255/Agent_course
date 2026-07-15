@@ -1,0 +1,18 @@
+{
+  "title": "Java语言核心精讲",
+  "author": "郑天民",
+  "description": "面向全栈应用开发，这门Spring Boot课程精心提炼了必备的Spring生态技术栈。以框架内核与设计思想为纲，以项目实战为轴，让您充分拥抱AI Coding时代，用Spring Boot框架从容应对全栈开发需求。",
+  "playerPath": "AI大全栈 / Java / Spring Boot",
+  "resourceUrl": "gitee.com/dev-edu/spring-boot",
+  "skills": [
+    "Spring Boot"
+  ],
+  "type": "录播",
+  "status": "已上架",
+  "catalog": [
+    {
+      "title": "课程导言",
+      "showIndex": true
+    }
+  ]
+}
