@@ -13,4 +13,10 @@ export const NAV_ITEMS = [
     icon: 'pi pi-arrow-right',
     title: '前向传播 · 全连接神经网络',
   },
+  {
+    path: '/backward',
+    label: '反向传播',
+    icon: 'pi pi-arrow-left',
+    title: '反向传播 · 全连接神经网络',
+  },
 ]

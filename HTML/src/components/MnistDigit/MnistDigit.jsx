@@ -42,7 +42,8 @@ function getOffset(row, col) {
   return { x, y };
 }
 
-const MnistDigit = forwardRef(function MnistDigit(_, ref) {
+const MnistDigit = forwardRef(function MnistDigit({ row, col }, ref) {
+  const fixed = row != null && col != null
   const [index, setIndex] = useState(() =>
     Math.floor(Math.random() * GRID_COLS * GRID_ROWS),
   );
@@ -53,9 +54,9 @@ const MnistDigit = forwardRef(function MnistDigit(_, ref) {
 
   useImperativeHandle(ref, () => ({ refresh }), [refresh]);
 
-  const row = Math.floor(index / GRID_COLS);
-  const col = index % GRID_COLS;
-  const { x, y } = getOffset(row, col);
+  const r = fixed ? row : Math.floor(index / GRID_COLS);
+  const c = fixed ? col : index % GRID_COLS;
+  const { x, y } = getOffset(r, c);
 
   return (
     <div
