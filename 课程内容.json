@@ -25,7 +25,9 @@
     "反向传播",
     "Mini-Batch",
     "泛化",
-    "过拟合"
+    "过拟合",
+    "Token",
+    "BPE"
   ],
   "type": "录播",
   "status": "已上架",
@@ -52,6 +54,10 @@
     },
     {
       "title": "训练模式和框架",
+      "showIndex": true
+    },
+    {
+      "title": "词元",
       "showIndex": true
     }
   ]
