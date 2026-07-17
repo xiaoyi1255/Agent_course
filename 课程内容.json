@@ -27,7 +27,10 @@
     "泛化",
     "过拟合",
     "Token",
-    "BPE"
+    "BPE",
+    "transformers库",
+    "Hugging Face",
+    "token统计"
   ],
   "type": "录播",
   "status": "已上架",
@@ -58,6 +61,10 @@
     },
     {
       "title": "词元",
+      "showIndex": true
+    },
+    {
+      "title": "token统计",
       "showIndex": true
     }
   ]
