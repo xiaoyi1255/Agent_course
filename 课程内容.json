@@ -6,7 +6,11 @@
   "resourceUrl": "gitee.com/dev-edu/spring-boot",
   "skills": [
 	"Spring",
-    "Spring Boot"
+    "Spring Boot",
+    "Web应用结构",
+    "分层架构",
+    "配置体系"
+	
   ],
   "type": "录播",
   "status": "已上架",
@@ -17,6 +21,14 @@
     },
 	{
       "title": "Spring Boot概述与快速入门",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Boot应用程序结构与分层设计",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Boot配置体系",
       "showIndex": true
     }
   ]
