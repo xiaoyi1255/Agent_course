@@ -19,4 +19,10 @@ export const NAV_ITEMS = [
     icon: 'pi pi-arrow-left',
     title: '反向传播 · 全连接神经网络',
   },
+  {
+    path: '/embedding',
+    label: '词嵌入',
+    icon: 'pi pi-table',
+    title: '词嵌入 · Transformer 第一阶段',
+  },
 ]

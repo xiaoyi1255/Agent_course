@@ -3,6 +3,7 @@ import Layout from './layout/Layout.jsx'
 import NeuronPage from './pages/NeuronPage/NeuronPage.jsx'
 import ForwardPropagationPage from './pages/ForwardPropagationPage/ForwardPropagationPage.jsx'
 import BackPropagationPage from './pages/BackPropagationPage/BackPropagationPage.jsx'
+import TokenEmbeddingPage from './pages/TokenEmbeddingPage/TokenEmbeddingPage.jsx'
 
 export default function App() {
   return (
@@ -12,6 +13,7 @@ export default function App() {
         <Route path="/neuron" element={<NeuronPage />} />
         <Route path="/forward" element={<ForwardPropagationPage />} />
         <Route path="/backward" element={<BackPropagationPage />} />
+        <Route path="/embedding" element={<TokenEmbeddingPage />} />
       </Route>
     </Routes>
   )
