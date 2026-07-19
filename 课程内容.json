@@ -30,7 +30,8 @@
     "BPE",
     "transformers库",
     "Hugging Face",
-    "token统计"
+    "token统计",
+    "矩阵的数学运算"
   ],
   "type": "录播",
   "status": "已上架",
@@ -65,6 +66,10 @@
     },
     {
       "title": "token统计",
+      "showIndex": true
+    },
+    {
+      "title": "神经网络的本质",
       "showIndex": true
     }
   ]
