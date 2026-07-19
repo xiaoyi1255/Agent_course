@@ -9,7 +9,8 @@
     "Spring Boot",
     "Web应用结构",
     "分层架构",
-    "配置体系"
+    "配置体系",
+    "Starter机制"
 	
   ],
   "type": "录播",
@@ -29,6 +30,10 @@
     },
 	{
       "title": "Spring Boot配置体系",
+      "showIndex": true
+    },
+	{
+      "title": "自动配置原理与Starter机制",
       "showIndex": true
     }
   ]
