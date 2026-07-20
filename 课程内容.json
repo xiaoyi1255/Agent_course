@@ -10,7 +10,8 @@
     "Web应用结构",
     "分层架构",
     "配置体系",
-    "Starter机制"
+    "Starter机制",
+    "依赖注入"
 	
   ],
   "type": "录播",
@@ -34,6 +35,10 @@
     },
 	{
       "title": "自动配置原理与Starter机制",
+      "showIndex": true
+    },
+	{
+      "title": "依赖注入基本概念与三种注入方式",
       "showIndex": true
     }
   ]
