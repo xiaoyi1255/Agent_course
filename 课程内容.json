@@ -33,7 +33,9 @@
     "token统计",
     "矩阵的数学运算",
     "词嵌入(Embedding)",
-    "上下文窗口"
+    "上下文窗口",
+    "QKV矩阵",
+    "多头注意力"
   ],
   "type": "录播",
   "status": "已上架",
@@ -76,6 +78,10 @@
     },
     {
       "title": "词嵌入",
+      "showIndex": true
+    },
+    {
+      "title": "注意力机制",
       "showIndex": true
     }
   ]

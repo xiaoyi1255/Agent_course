@@ -299,6 +299,38 @@
   border-color: rgba(192, 132, 252, 0.25);
 }
 
+.atp-label-score {
+  color: var(--amber) !important;
+}
+
+.atp-softmax-label {
+  color: var(--cyan);
+  margin-left: 4px;
+}
+
+/* ---------- 多头拼接 ---------- */
+.atp-multihead-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.atp-multihead-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.atp-arrow-down {
+  padding: 0;
+}
+
+.atp-matrix-score {
+  border-color: rgba(255, 179, 92, 0.3);
+}
+
 /* ---------- 多头切分线 ---------- */
 .atp-matrix-container {
   position: relative;
