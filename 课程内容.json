@@ -39,7 +39,10 @@
     "位置编码",
     "前馈网络FFN",
     "残差连接",
-    "自监督"
+    "自监督",
+    "采样策略",
+    "K-V缓存",
+    "预填充(Prefill)"
   ],
   "type": "录播",
   "status": "已上架",
@@ -90,6 +93,10 @@
     },
     {
       "title": "Transformer的完整训练流程",
+      "showIndex": true
+    },
+    {
+      "title": "推理机制",
       "showIndex": true
     }
   ]
