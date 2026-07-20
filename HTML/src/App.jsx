@@ -4,6 +4,7 @@ import NeuronPage from './pages/NeuronPage/NeuronPage.jsx'
 import ForwardPropagationPage from './pages/ForwardPropagationPage/ForwardPropagationPage.jsx'
 import BackPropagationPage from './pages/BackPropagationPage/BackPropagationPage.jsx'
 import TokenEmbeddingPage from './pages/TokenEmbeddingPage/TokenEmbeddingPage.jsx'
+import AttentionPage from './pages/AttentionPage/AttentionPage.jsx'
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
         <Route path="/forward" element={<ForwardPropagationPage />} />
         <Route path="/backward" element={<BackPropagationPage />} />
         <Route path="/embedding" element={<TokenEmbeddingPage />} />
+        <Route path="/attention" element={<AttentionPage />} />
       </Route>
     </Routes>
   )

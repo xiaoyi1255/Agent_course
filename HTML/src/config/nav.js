@@ -25,4 +25,10 @@ export const NAV_ITEMS = [
     icon: 'pi pi-table',
     title: '词嵌入 · Transformer 第一阶段',
   },
+  {
+    path: '/attention',
+    label: '注意力机制',
+    icon: 'pi pi-eye',
+    title: '自注意力 · Transformer 第二阶段',
+  },
 ]
