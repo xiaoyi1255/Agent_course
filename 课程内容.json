@@ -42,7 +42,10 @@
     "自监督",
     "采样策略",
     "K-V缓存",
-    "预填充(Prefill)"
+    "预填充(Prefill)",
+    "预训练",
+    "后训练",
+    "思维链CoT"
   ],
   "type": "录播",
   "status": "已上架",
@@ -97,6 +100,10 @@
     },
     {
       "title": "推理机制",
+      "showIndex": true
+    },
+    {
+      "title": "训练阶段",
       "showIndex": true
     }
   ]
