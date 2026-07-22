@@ -33,11 +33,6 @@ class Model:
                 list, [{"role": m.role, "content": m.content} for m in messages]
             ),
             stream=True,
-            extra_body={
-                "thinking": {"type": "disabled"},
-                "thinking": False,
-                "think": False,
-            },
         )
         is_on_reasoning = False
         full_reasoning_content = ""  # 完整的思维链
