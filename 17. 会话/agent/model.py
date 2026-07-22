@@ -31,7 +31,7 @@ class Model:
 
         if session:
             content = response.choices[0].message.content or ""
-            session.add_message(cast(dict, response.choices[0].message))
+            session.add_message(response.choices[0].message.to_dict())
 
         return response
 
