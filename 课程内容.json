@@ -48,7 +48,9 @@
     "思维链CoT",
     "Ollama",
     "OpenAI SDK",
-    "视觉能力"
+    "视觉能力",
+    "系统提示词",
+    "提示词模板"
   ],
   "type": "录播",
   "status": "已上架",
@@ -111,6 +113,10 @@
     },
     {
       "title": "Ollama",
+      "showIndex": true
+    },
+    {
+      "title": "系统提示词",
       "showIndex": true
     }
   ]
