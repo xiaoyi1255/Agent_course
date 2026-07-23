@@ -54,7 +54,8 @@
     "会话",
     "缓存命中",
     "tool calling",
-    "function calling"
+    "function calling",
+    "Pydantic 动态模型"
   ],
   "type": "录播",
   "status": "已上架",
@@ -129,6 +130,10 @@
     },
     {
       "title": "tools",
+      "showIndex": true
+    },
+    {
+      "title": "封装tools",
       "showIndex": true
     }
   ]
