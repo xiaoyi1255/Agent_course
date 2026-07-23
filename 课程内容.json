@@ -52,7 +52,9 @@
     "系统提示词",
     "提示词模板",
     "会话",
-    "缓存命中"
+    "缓存命中",
+    "tool calling",
+    "function calling"
   ],
   "type": "录播",
   "status": "已上架",
@@ -123,6 +125,10 @@
     },
     {
       "title": "会话",
+      "showIndex": true
+    },
+    {
+      "title": "tools",
       "showIndex": true
     }
   ]
