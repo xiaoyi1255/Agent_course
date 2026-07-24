@@ -3,7 +3,7 @@
   "author": "袁进",
   "description": "",
   "playerPath": "AI大全栈 / AI / Agents底层逻辑",
-  "resourceUrl": "https://gitee.com/dev-edu/ai-core",
+  "resourceUrl": "https://gitee.com/dev-edu/agent-core",
   "skills": [
     "AI岗位/薪资分布",
     "AI学习路线",
@@ -55,7 +55,8 @@
     "缓存命中",
     "tool calling",
     "function calling",
-    "Pydantic 动态模型"
+    "Pydantic 动态模型",
+    "ReAct"
   ],
   "type": "录播",
   "status": "已上架",
@@ -134,6 +135,10 @@
     },
     {
       "title": "封装tools",
+      "showIndex": true
+    },
+    {
+      "title": "ReAct",
       "showIndex": true
     }
   ]
