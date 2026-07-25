@@ -14,7 +14,9 @@
     "依赖注入"，
 	"循环依赖"，
 	"AOP"，
-	"动态代理"	
+	"动态代理"，
+	"Spring AOP"
+	
   ],
   "type": "录播",
   "status": "已上架",
@@ -49,6 +51,14 @@
     },
 	{
       "title": "AOP编程思想与动态代理机制",
+      "showIndex": true
+    },
+	{
+      "title": " Spring AOP实战：日志切面",
+      "showIndex": true
+    },
+	{
+      "title": "Spring AOP实战：性能监控与异常处理",
       "showIndex": true
     }
   ]
