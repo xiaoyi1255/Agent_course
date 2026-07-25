@@ -56,7 +56,9 @@
     "tool calling",
     "function calling",
     "Pydantic 动态模型",
-    "ReAct"
+    "ReAct",
+    "Agent",
+    "轮次"
   ],
   "type": "录播",
   "status": "已上架",
@@ -139,6 +141,10 @@
     },
     {
       "title": "ReAct",
+      "showIndex": true
+    },
+    {
+      "title": "Agent",
       "showIndex": true
     }
   ]
