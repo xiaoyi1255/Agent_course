@@ -11,12 +11,13 @@
     "分层架构",
     "配置体系",
     "Starter机制",
-    "依赖注入"，
-	"循环依赖"，
-	"AOP"，
-	"动态代理"，
-	"Spring AOP"
-	
+    "依赖注入",
+	"循环依赖",
+	"AOP",
+	"动态代理",
+	"Spring AOP",
+	"HTTP协议",
+	"Web服务"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -59,6 +60,10 @@
     },
 	{
       "title": "Spring AOP实战：性能监控与异常处理",
+      "showIndex": true
+    },
+	{
+      "title": "HTTP协议与Web服务开发流程",
       "showIndex": true
     }
   ]
