@@ -17,7 +17,9 @@
 	"动态代理",
 	"Spring AOP",
 	"HTTP协议",
-	"Web服务"	
+	"Web服务",
+	"Servlet",
+	"WebMVC"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -64,6 +66,10 @@
     },
 	{
       "title": "HTTP协议与Web服务开发流程",
+      "showIndex": true
+    },
+	{
+      "title": "Servlet与Spring WebMVC架构解析",
       "showIndex": true
     }
   ]
