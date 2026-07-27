@@ -58,7 +58,10 @@
     "Pydantic 动态模型",
     "ReAct",
     "Agent",
-    "轮次"
+    "轮次",
+    "Tavily",
+    "Skill",
+    "渐进式披露"
   ],
   "type": "录播",
   "status": "已上架",
@@ -145,6 +148,14 @@
     },
     {
       "title": "Agent",
+      "showIndex": true
+    },
+    {
+      "title": "Agent 搜索引擎",
+      "showIndex": true
+    },
+    {
+      "title": "Skill",
       "showIndex": true
     }
   ]
