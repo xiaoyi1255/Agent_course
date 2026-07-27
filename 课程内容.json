@@ -61,7 +61,8 @@
     "轮次",
     "Tavily",
     "Skill",
-    "渐进式披露"
+    "渐进式披露",
+    "MCP协议"
   ],
   "type": "录播",
   "status": "已上架",
@@ -156,6 +157,10 @@
     },
     {
       "title": "Skill",
+      "showIndex": true
+    },
+    {
+      "title": "MCP协议",
       "showIndex": true
     }
   ]
