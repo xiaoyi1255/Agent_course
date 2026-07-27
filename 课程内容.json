@@ -1,0 +1,18 @@
+{
+  "title": "OAuth2",
+  "author": "郑天民",
+  "description": "本课程系统讲解OAuth2协议核心概念、授权模式与实战应用，涵盖授权码、令牌刷新、安全策略，助你构建安全的第三方授权系统。",
+  "playerPath": "AI大全栈 / 通用 / OAuth2",
+  "resourceUrl": "gitee.com/dev-edu/oauth2",
+  "skills": [
+    "OAuth2协议"
+  ],
+  "type": "录播",
+  "status": "已上架",
+  "catalog": [
+    {
+      "title": "课程导言",
+      "showIndex": true
+    }
+  ]
+}
