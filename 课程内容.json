@@ -19,7 +19,10 @@
 	"HTTP协议",
 	"Web服务",
 	"Servlet",
-	"WebMVC"	
+	"WebMVC",
+	"Controller",
+	"参数绑定",
+	"参数校验"
   ],
   "type": "录播",
   "status": "已上架",
@@ -70,6 +73,10 @@
     },
 	{
       "title": "Servlet与Spring WebMVC架构解析",
+      "showIndex": true
+    },
+	{
+      "title": "REST API开发：请求映射与参数处理",
       "showIndex": true
     }
   ]
