@@ -10,6 +10,8 @@ class Chunk:
 def chunk_generator(stream):
     is_on_reasoning = False
     for chunk in stream:
+        if len(chunk.choices) == 0:
+            continue
         delta = chunk.choices[0].delta
         content = delta.content  # 正文内容
         # 推理内容，为了兼容性，尝试获取两个字段的值。

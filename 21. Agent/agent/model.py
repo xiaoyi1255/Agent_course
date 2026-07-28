@@ -46,6 +46,8 @@ class Builder(ABC):
     def emit(self, chunk: ChatCompletionChunk):
         if self.compoleted:
             return
+        if not chunk.choices:
+            return
         delta = chunk.choices[0].delta
         field_name, start_event_name, event_name, end_event_name = self._key_names(
             delta
@@ -152,9 +154,9 @@ class Model(EventEmitter):
         response = self._client.chat.completions.create(
             model=self.model_name,
             messages=cast(list, session.messages),
-            tools=session.tools,
+            tools=session.tools,  # type: ignore
             stream=stream,
-        )
+        )  # type: ignore
         return self._process(session, response)
 
     def _normalize_result_from_response(self, response: ChatCompletion):

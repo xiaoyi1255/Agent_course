@@ -46,6 +46,8 @@ class Builder(ABC):
     def emit(self, chunk: ChatCompletionChunk):
         if self.compoleted:
             return
+        if not chunk.choices:
+            return
         delta = chunk.choices[0].delta
         field_name, start_event_name, event_name, end_event_name = self._key_names(
             delta

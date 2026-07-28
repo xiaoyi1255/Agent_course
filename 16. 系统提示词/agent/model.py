@@ -38,6 +38,8 @@ class Model:
         full_reasoning_content = ""  # 完整的思维链
         full_content = ""  # 完整的内容
         for chunk in stream:
+            if not chunk.choices:
+                continue
             delta = chunk.choices[0].delta
             content = delta.content
             reasoning_content = getattr(delta, "reasoning_content", None)

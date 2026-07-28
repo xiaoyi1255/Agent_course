@@ -51,6 +51,8 @@ class Model:
         full_content = ""
         reasoning_field = ""
         for chunk in stream:
+            if not chunk.choices:
+                continue
             delta = chunk.choices[0].delta
             content = delta.content
             reasoning_field_temp = "reasoning_content"
