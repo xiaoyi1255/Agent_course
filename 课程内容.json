@@ -62,7 +62,8 @@
     "Tavily",
     "Skill",
     "渐进式披露",
-    "MCP协议"
+    "MCP协议",
+    "实现MCP客户端"
   ],
   "type": "录播",
   "status": "已上架",
@@ -161,6 +162,10 @@
     },
     {
       "title": "MCP协议",
+      "showIndex": true
+    },
+    {
+      "title": "MCP Client",
       "showIndex": true
     }
   ]
