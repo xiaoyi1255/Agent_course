@@ -63,7 +63,8 @@
     "Skill",
     "渐进式披露",
     "MCP协议",
-    "实现MCP客户端"
+    "实现MCP客户端",
+    "Agent接入MCP"
   ],
   "type": "录播",
   "status": "已上架",
@@ -166,6 +167,10 @@
     },
     {
       "title": "MCP Client",
+      "showIndex": true
+    },
+    {
+      "title": "Agent接入MCP",
       "showIndex": true
     }
   ]
