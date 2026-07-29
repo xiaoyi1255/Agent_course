@@ -64,7 +64,8 @@
     "渐进式披露",
     "MCP协议",
     "实现MCP客户端",
-    "Agent接入MCP"
+    "Agent接入MCP",
+    "自定义MCP服务器"
   ],
   "type": "录播",
   "status": "已上架",
@@ -171,6 +172,10 @@
     },
     {
       "title": "Agent接入MCP",
+      "showIndex": true
+    },
+    {
+      "title": "实现MCP服务器",
       "showIndex": true
     }
   ]
