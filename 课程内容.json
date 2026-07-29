@@ -66,7 +66,9 @@
     "实现MCP客户端",
     "Agent接入MCP",
     "自定义MCP服务器",
-    "对比Skill和MCP"
+    "对比Skill和MCP",
+    "子代理",
+    "Sub Agent"
   ],
   "type": "录播",
   "status": "已上架",
@@ -181,6 +183,10 @@
     },
     {
       "title": "Skill VS MCP",
+      "showIndex": true
+    },
+    {
+      "title": "子代理",
       "showIndex": true
     }
   ]
