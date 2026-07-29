@@ -68,7 +68,12 @@
     "自定义MCP服务器",
     "对比Skill和MCP",
     "子代理",
-    "Sub Agent"
+    "Sub Agent",
+    "Prompt Engeering",
+    "Context Engeering",
+    "Harness Engeering",
+    "Loop Engeering",
+    "Graph Engeering"
   ],
   "type": "录播",
   "status": "已上架",
@@ -187,6 +192,26 @@
     },
     {
       "title": "子代理",
+      "showIndex": true
+    },
+    {
+      "title": "Prompt Engeering",
+      "showIndex": true
+    },
+    {
+      "title": "Context Engeering",
+      "showIndex": true
+    },
+    {
+      "title": "Harness Engeering",
+      "showIndex": true
+    },
+    {
+      "title": "Loop Engeering",
+      "showIndex": true
+    },
+    {
+      "title": "Graph Engeering",
       "showIndex": true
     }
   ]
