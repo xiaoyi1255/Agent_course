@@ -5,7 +5,9 @@
   "playerPath": "AI大全栈 / 通用 / OAuth2",
   "resourceUrl": "gitee.com/dev-edu/oauth2",
   "skills": [
-    "OAuth2协议"
+    "OAuth2协议",
+	"OAuth2角色",
+	"OAuth2授权模式"
   ],
   "type": "录播",
   "status": "已上架",
