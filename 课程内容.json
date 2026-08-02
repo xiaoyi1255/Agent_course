@@ -12,7 +12,8 @@
 	"隐式模式",
 	"密码模式",
 	"客户的凭证模式",
-	"模式选型"
+	"模式选型",
+	"PKCE"
   ],
   "type": "录播",
   "status": "已上架",
@@ -27,6 +28,14 @@
     },
 	{
       "title": "OAuth2的授权模式与选型",
+      "showIndex": true
+    },
+	{
+      "title": "授权码模式：流程、参数与设计",
+      "showIndex": true
+    },
+	{
+      "title": "授权码模式+PKCE：移动端安全增强",
       "showIndex": true
     }
   ]
