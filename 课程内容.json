@@ -1,0 +1,18 @@
+{
+  "title": "OAuth2",
+  "author": "郑天民",
+  "description": "本课程系统讲解RBAC（基于角色的访问控制）授权模型核心理论、设计范式与落地实践，助你构建灵活、可扩展且安全合规的企业级权限体系。",
+  "playerPath": "AI大全栈 / 通用 / RBAC",
+  "resourceUrl": "gitee.com/dev-edu/oauth2",
+  "skills": [
+    "授权模型"
+  ],
+  "type": "录播",
+  "status": "已上架",
+  "catalog": [
+    {
+      "title": "权限控制的需求和实现模型",
+      "showIndex": true
+    }
+  ]
+}
