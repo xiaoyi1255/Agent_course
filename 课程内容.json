@@ -15,7 +15,8 @@
 	"模式选型",
 	"PKCE",
 	"OIDC",
-	"令牌管理"
+	"令牌管理",
+	"案例实战"
   ],
   "type": "录播",
   "status": "已上架",
@@ -43,9 +44,13 @@
 	{
       "title": "OIDC：在OAuth2上加一层身份认证",
       "showIndex": true
-    },
+    ,
 	{
       "title": "令牌的生命周期管理和最佳实践",
+      "showIndex": true
+    },
+	{
+      "title": "OAuth2收官实战",
       "showIndex": true
     }
   ]
