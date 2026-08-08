@@ -9,7 +9,8 @@
 	"RBAC",
 	"用户",
 	"角色",
-	"权限"
+	"权限",
+	"数据库模式"
   ],
   "type": "录播",
   "status": "已上架",
@@ -20,6 +21,10 @@
     },
 	{
       "title": "RBAC核心模型：用户、角色和权限",
+      "showIndex": true
+    },
+	{
+      "title": "RBAC数据库设计",
       "showIndex": true
     }
   ]
