@@ -10,7 +10,8 @@
 	"用户",
 	"角色",
 	"权限",
-	"数据库模式"
+	"数据库模式",
+	"API设计"
   ],
   "type": "录播",
   "status": "已上架",
@@ -25,6 +26,10 @@
     },
 	{
       "title": "RBAC数据库设计",
+      "showIndex": true
+    },
+	{
+      "title": "RBAC API接口层设计",
       "showIndex": true
     }
   ]
