@@ -11,7 +11,9 @@
 	"角色",
 	"权限",
 	"数据库模式",
-	"API设计"
+	"API设计",
+	"OAuth2融合",
+	"案例实战"
   ],
   "type": "录播",
   "status": "已上架",
@@ -30,6 +32,10 @@
     },
 	{
       "title": "RBAC API接口层设计",
+      "showIndex": true
+    },
+	{
+      "title": "RBAC收官实战",
       "showIndex": true
     }
   ]
