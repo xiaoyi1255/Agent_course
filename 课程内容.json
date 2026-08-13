@@ -26,7 +26,9 @@
 	"响应封装",
 	"全局异常处理",
 	"过滤器",
-	"拦截器"
+	"拦截器",,
+	"OpenAPI规范"
+	"REST API文档"
   ],
   "type": "录播",
   "status": "已上架",
@@ -89,6 +91,10 @@
     },
 	{
       "title": "REST API高级：过滤器与拦截器实战",
+      "showIndex": true
+    },
+	{
+      "title": "REST API文档自动生成与API规范",
       "showIndex": true
     }
   ]
