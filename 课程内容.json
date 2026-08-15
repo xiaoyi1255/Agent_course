@@ -29,7 +29,10 @@
 	"拦截器",
 	"OpenAPI规范",
 	"REST API文档",
-	"RestTemplate"
+	"RestTemplate",
+	"响应式编程",
+	"WebFlux",
+	"WebClient"
   ],
   "type": "录播",
   "status": "已上架",
@@ -100,6 +103,10 @@
     },
 	{
       "title": "RestTemplate与服务间调用",
+      "showIndex": true
+    },
+	{
+      "title": "Spring WebFlux编程模型与实战用",
       "showIndex": true
     }
   ]
