@@ -32,7 +32,8 @@
 	"RestTemplate",
 	"响应式编程",
 	"WebFlux",
-	"WebClient"
+	"WebClient",
+	"JDBC规范"
   ],
   "type": "录播",
   "status": "已上架",
@@ -106,7 +107,11 @@
       "showIndex": true
     },
 	{
-      "title": "Spring WebFlux编程模型与实战用",
+      "title": "Spring WebFlux编程模型与实战",
+      "showIndex": true
+    },
+	{
+      "title": "JDBC规范解析",
       "showIndex": true
     }
   ]
