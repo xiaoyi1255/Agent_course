@@ -33,7 +33,9 @@
 	"响应式编程",
 	"WebFlux",
 	"WebClient",
-	"JDBC规范"
+	"JDBC规范",
+	"Spring JDBC",
+	"JdbcTemplate"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -112,6 +114,10 @@
     },
 	{
       "title": "JDBC规范解析",
+      "showIndex": true
+    },
+	{
+      "title": "Spring JDBC解决方案与JdbcTemplate基础",
       "showIndex": true
     }
   ]
