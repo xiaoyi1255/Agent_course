@@ -35,7 +35,8 @@
 	"WebClient",
 	"JDBC规范",
 	"Spring JDBC",
-	"JdbcTemplate"	
+	"JdbcTemplate",
+	"SimpleJdbcInsert"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -118,6 +119,10 @@
     },
 	{
       "title": "Spring JDBC解决方案与JdbcTemplate基础",
+      "showIndex": true
+    },
+	{
+      "title": "JdbcTemplate高级操作与SimpleJdbcInsert",
       "showIndex": true
     }
   ]
