@@ -36,7 +36,9 @@
 	"JDBC规范",
 	"Spring JDBC",
 	"JdbcTemplate",
-	"SimpleJdbcInsert"	
+	"SimpleJdbcInsert",
+	"模板方法和回调机制",
+	"手写JdbcTemplate"		
   ],
   "type": "录播",
   "status": "已上架",
@@ -123,6 +125,10 @@
     },
 	{
       "title": "JdbcTemplate高级操作与SimpleJdbcInsert",
+      "showIndex": true
+    },
+	{
+      "title": "自己动手写一个JdbcTemplate",
       "showIndex": true
     }
   ]
