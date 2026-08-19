@@ -4,6 +4,8 @@
     "kind": "uv",
     "root": "."
   },
-  "graphs": {},
+  "graphs": {
+    "agent": "langchain_python.agents.main_agent:agent"
+  },
   "env": ".env"
 }
