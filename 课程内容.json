@@ -4,7 +4,14 @@
   "description": "",
   "playerPath": "AI大全栈 / AI / LangChain框架核心应用",
   "resourceUrl": "https://gitee.com/dev-edu/langchain-python",
-  "skills": ["langchain agent", "response format", "收获地址提取"],
+  "skills": [
+    "langchain agent",
+    "response format",
+    "收获地址提取",
+    "中间件",
+    "node hook",
+    "wrap hook"
+  ],
   "type": "录播",
   "status": "已上架",
   "catalog": [
@@ -18,6 +25,10 @@
     },
     {
       "title": "结构化输出",
+      "showIndex": true
+    },
+    {
+      "title": "中间件",
       "showIndex": true
     }
   ]
