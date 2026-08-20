@@ -10,7 +10,8 @@
     "收获地址提取",
     "中间件",
     "node hook",
-    "wrap hook"
+    "wrap hook",
+    "dynamic prompt"
   ],
   "type": "录播",
   "status": "已上架",
@@ -29,6 +30,10 @@
     },
     {
       "title": "中间件",
+      "showIndex": true
+    },
+    {
+      "title": "动态提示词",
       "showIndex": true
     }
   ]
