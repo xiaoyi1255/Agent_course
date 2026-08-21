@@ -40,7 +40,8 @@
 	"模板方法和回调机制",
 	"手写JdbcTemplate",
 	"事务管理",
-	"TransactionTemplate"	
+	"TransactionTemplate",
+	"@Transactional"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -135,6 +136,10 @@
     },
 	{
       "title": "Spring事务管理基础",
+      "showIndex": true
+    },
+	{
+      "title": "Spring声明式事务与事务传播",
       "showIndex": true
     }
   ]
