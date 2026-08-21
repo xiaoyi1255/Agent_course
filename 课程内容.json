@@ -13,7 +13,9 @@
     "wrap hook",
     "dynamic prompt",
     "dynamic model",
-    "prebuilt middleware"
+    "prebuilt middleware",
+    "PII 检测",
+    "自定义 PII 检测规则"
   ],
   "type": "录播",
   "status": "已上架",
@@ -44,6 +46,10 @@
     },
     {
       "title": "预置中间件",
+      "showIndex": true
+    },
+    {
+      "title": "PII",
       "showIndex": true
     }
   ]
