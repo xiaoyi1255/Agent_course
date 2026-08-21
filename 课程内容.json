@@ -1,9 +1,9 @@
 {
-  "title": "LangChain框架核心应用",
+  "title": "LangChain + DeepAgent 开发实战",
   "author": "袁进",
   "description": "",
-  "playerPath": "AI大全栈 / AI / LangChain框架核心应用",
-  "resourceUrl": "https://gitee.com/dev-edu/langchain-python",
+  "playerPath": "AI大全栈 / AI / LangChain + DeepAgent 开发实战",
+  "resourceUrl": "https://gitee.com/dev-edu/langchain-deepagent",
   "skills": [
     "langchain agent",
     "response format",
