@@ -11,7 +11,8 @@
     "中间件",
     "node hook",
     "wrap hook",
-    "dynamic prompt"
+    "dynamic prompt",
+    "dynamic model"
   ],
   "type": "录播",
   "status": "已上架",
@@ -34,6 +35,10 @@
     },
     {
       "title": "动态提示词",
+      "showIndex": true
+    },
+    {
+      "title": "动态模型",
       "showIndex": true
     }
   ]
