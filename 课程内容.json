@@ -41,7 +41,9 @@
 	"手写JdbcTemplate",
 	"事务管理",
 	"TransactionTemplate",
-	"@Transactional"	
+	"@Transactional",
+	"ORM框架",
+	"Spring Data架构"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -140,6 +142,10 @@
     },
 	{
       "title": "Spring声明式事务与事务传播",
+      "showIndex": true
+    },
+	{
+      "title": "ORM核心概念与Spring Data架构",
       "showIndex": true
     }
   ]
