@@ -15,7 +15,8 @@
     "dynamic model",
     "prebuilt middleware",
     "PII 检测",
-    "自定义 PII 检测规则"
+    "自定义 PII 检测规则",
+    "deepagent的实现逻辑"
   ],
   "type": "录播",
   "status": "已上架",
@@ -54,6 +55,10 @@
     },
     {
       "title": "阶段总结",
+      "showIndex": true
+    },
+    {
+      "title": "认识 deepagent",
       "showIndex": true
     }
   ]
