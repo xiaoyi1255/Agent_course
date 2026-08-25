@@ -18,7 +18,8 @@
     "自定义 PII 检测规则",
     "deepagent的实现逻辑",
     "tool消息补全",
-    "文件后端"
+    "文件后端",
+    "沙箱技术方案选型"
   ],
   "type": "录播",
   "status": "已上架",
@@ -69,6 +70,10 @@
     },
     {
       "title": "文件系统工具",
+      "showIndex": true
+    },
+    {
+      "title": "沙箱",
       "showIndex": true
     }
   ]
