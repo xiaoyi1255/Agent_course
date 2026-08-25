@@ -16,7 +16,8 @@
     "prebuilt middleware",
     "PII 检测",
     "自定义 PII 检测规则",
-    "deepagent的实现逻辑"
+    "deepagent的实现逻辑",
+    "tool消息补全"
   ],
   "type": "录播",
   "status": "已上架",
@@ -59,6 +60,10 @@
     },
     {
       "title": "认识 deepagent",
+      "showIndex": true
+    },
+    {
+      "title": "tool的中断与补全",
       "showIndex": true
     }
   ]
