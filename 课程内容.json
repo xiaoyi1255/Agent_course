@@ -19,7 +19,10 @@
     "deepagent的实现逻辑",
     "tool消息补全",
     "文件后端",
-    "沙箱技术方案选型"
+    "沙箱技术方案选型",
+    "阿里云沙箱",
+    "沙箱挂载点",
+    "E2B SDK"
   ],
   "type": "录播",
   "status": "已上架",
@@ -74,6 +77,10 @@
     },
     {
       "title": "沙箱",
+      "showIndex": true
+    },
+    {
+      "title": "E2B",
       "showIndex": true
     }
   ]

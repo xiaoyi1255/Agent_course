@@ -26,6 +26,19 @@ class TavilySettings(BaseSettingsWithEnv):
     model_config = {"env_prefix": "TAVILY_"}
 
 
+class SandboxSettings(BaseSettingsWithEnv):
+    api_key: str = ""
+    api_url: str = ""
+    domain: str = ""
+    role_arn: str = ""
+    oss_endpoint: str = ""
+    oss_bucket: str = ""
+    template: str = ""
+
+    model_config = {"env_prefix": "E2B_"}
+
+
 openai_settings = OpenAISettings()
 anthropic_settings = AnthropicSettings()
 tavily_settings = TavilySettings()
+sandbox_settings = SandboxSettings()
