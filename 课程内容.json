@@ -43,7 +43,8 @@
 	"TransactionTemplate",
 	"@Transactional",
 	"ORM框架",
-	"Spring Data架构"	
+	"Spring Data架构",
+	"Spring Data JPA"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -146,6 +147,10 @@
     },
 	{
       "title": "ORM核心概念与Spring Data架构",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Data JPA快速上手",
       "showIndex": true
     }
   ]
