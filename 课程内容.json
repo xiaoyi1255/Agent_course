@@ -82,6 +82,10 @@
     {
       "title": "E2B",
       "showIndex": true
+    },
+    {
+      "title": "沙箱隔离方案",
+      "showIndex": true
     }
   ]
 }
