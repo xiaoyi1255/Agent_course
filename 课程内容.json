@@ -22,7 +22,9 @@
     "沙箱技术方案选型",
     "阿里云沙箱",
     "沙箱挂载点",
-    "E2B SDK"
+    "E2B SDK",
+    "实现服务端Coding Agent",
+    "产物在线预览"
   ],
   "type": "录播",
   "status": "已上架",
@@ -85,6 +87,10 @@
     },
     {
       "title": "沙箱隔离方案",
+      "showIndex": true
+    },
+    {
+      "title": "实现服务端CodingAgent",
       "showIndex": true
     }
   ]
