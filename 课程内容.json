@@ -26,7 +26,8 @@
     "实现服务端Coding Agent",
     "产物在线预览",
     "HITL中间件",
-    "审批"
+    "审批",
+    "文件读写权限控制"
   ],
   "type": "录播",
   "status": "已上架",
@@ -97,6 +98,10 @@
     },
     {
       "title": "HITL中间件",
+      "showIndex": true
+    },
+    {
+      "title": "文件操作权限",
       "showIndex": true
     }
   ]
