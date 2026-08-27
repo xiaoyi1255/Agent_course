@@ -24,7 +24,9 @@
     "沙箱挂载点",
     "E2B SDK",
     "实现服务端Coding Agent",
-    "产物在线预览"
+    "产物在线预览",
+    "HITL中间件",
+    "审批"
   ],
   "type": "录播",
   "status": "已上架",
@@ -91,6 +93,10 @@
     },
     {
       "title": "实现服务端CodingAgent",
+      "showIndex": true
+    },
+    {
+      "title": "HITL中间件",
       "showIndex": true
     }
   ]

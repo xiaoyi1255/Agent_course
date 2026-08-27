@@ -5,7 +5,8 @@
     "root": "."
   },
   "graphs": {
-    "conding_agent": "langchain_python.agents.coding_agent:agent"
+    "conding_agent": "langchain_python.agents.coding_agent:agent",
+    "hitl_agent_demo": "langchain_python.agents.demo.hitl_agent_demo:agent"
   },
   "env": ".env"
 }
