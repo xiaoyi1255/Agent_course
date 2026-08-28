@@ -44,7 +44,10 @@
 	"@Transactional",
 	"ORM框架",
 	"Spring Data架构",
-	"Spring Data JPA"	
+	"Spring Data JPA",
+	"方法命名查询",
+	"@Query注解",
+	"分页与排序"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -151,6 +154,10 @@
     },
 	{
       "title": "Spring Data JPA快速上手",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Data JPA高级查询",
       "showIndex": true
     }
   ]
