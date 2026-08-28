@@ -26,6 +26,13 @@ def _get_metadata_config(key: str):
                     "mountPoints": [
                         {
                             "bucketName": sandbox_settings.oss_bucket,
+                            "mountDir": "/home/user/skills",
+                            "bucketPath": "/skills",
+                            "endpoint": sandbox_settings.oss_endpoint,
+                            "readOnly": False,
+                        },
+                        {
+                            "bucketName": sandbox_settings.oss_bucket,
                             "mountDir": "/home/user/workspace",
                             "bucketPath": f"/{key}/workspace",
                             "endpoint": sandbox_settings.oss_endpoint,

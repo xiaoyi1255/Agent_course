@@ -121,4 +121,5 @@ agent = create_deep_agent(
         CodingAgentResponse,
         tool_message_content="最终交付信息已生成。",
     ),
+    skills=["/home/user/skills/"],
 )
