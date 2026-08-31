@@ -3,11 +3,11 @@ from typing import Literal, Self
 from deepagents import create_deep_agent
 from langchain.agents.structured_output import ToolStrategy
 from langchain.chat_models import init_chat_model
-from pydantic import BaseModel, Field, model_validator
-from langchain_mcp_adapters.client import MultiServerMCPClient
+from pydantic import BaseModel, Field
 from langchain_python.core.config import anthropic_settings
 from langchain_python.tools import tools
 from langchain_python.backends import AliyunSandboxBackend
+from deepagents.backends import CompositeBackend, FilesystemBackend
 
 
 class DeployedArtifact(BaseModel):
@@ -105,28 +105,22 @@ system_prompt = """# 角色
 """
 
 
-async def create_agent():
-    client = MultiServerMCPClient(
-        connections={
-            "langchain_mcp": {
-                "transport": "streamable_http",
-                "url": "https://docs.langchain.com/mcp",
-            }
+agent = create_deep_agent(
+    model=model,
+    tools=tools,
+    backend=CompositeBackend(
+        default=AliyunSandboxBackend(),
+        routes={
+            "/memories": FilesystemBackend(
+                "/Users/yuanjin/工作/课/录播课/AI/langchain-python/backup"
+            )
         },
-        tool_name_prefix=True,
-    )
-    mcp_tools = await client.get_tools()
-
-    agent = create_deep_agent(
-        model=model,
-        tools=[*tools, *mcp_tools],
-        backend=AliyunSandboxBackend(),
-        system_prompt=system_prompt,
-        response_format=ToolStrategy(
-            CodingAgentResponse,
-            tool_message_content="最终交付信息已生成。",
-        ),
-        skills=["/home/user/skills/"],
-    )
-
-    return agent
+    ),
+    system_prompt=system_prompt,
+    response_format=ToolStrategy(
+        CodingAgentResponse,
+        tool_message_content="最终交付信息已生成。",
+    ),
+    skills=["/home/user/skills/"],
+    memory=["/memories/Agents.md"],
+)

@@ -31,7 +31,8 @@
     "后端路由",
     "多模态消息",
     "skill中间件",
-    "MCP工具注入"
+    "MCP工具注入",
+    "Memory中间件"
   ],
   "type": "录播",
   "status": "已上架",
@@ -122,6 +123,10 @@
     },
     {
       "title": "MCP工具注入",
+      "showIndex": true
+    },
+    {
+      "title": "Memory中间件",
       "showIndex": true
     }
   ]
