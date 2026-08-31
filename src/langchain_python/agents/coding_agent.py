@@ -4,7 +4,7 @@ from deepagents import create_deep_agent
 from langchain.agents.structured_output import ToolStrategy
 from langchain.chat_models import init_chat_model
 from pydantic import BaseModel, Field, model_validator
-
+from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_python.core.config import anthropic_settings
 from langchain_python.tools import tools
 from langchain_python.backends import AliyunSandboxBackend
@@ -23,25 +23,18 @@ class DeployedArtifact(BaseModel):
 class CodingAgentResponse(BaseModel):
     """Coding Agent交付给用户的最终结构化响应。"""
 
-    status: Literal["completed", "cannot_deliver"] = Field(
+    status: Literal["completed", "cannot_deliver", "answer"] = Field(
         description=(
             "已完成并部署产物时使用completed；"
-            "需求超出平台交付能力时使用cannot_deliver"
+            "需求超出平台交付能力时使用cannot_deliver；"
+            "无部署产物、仅回答问题时可以使用answer"
         )
     )
-    summary: str = Field(description="向用户说明完成内容或无法交付原因的简要总结")
+    summary: str = Field(description="向用户说明完成内容或无法交付原因或问题的答案")
     artifacts: list[DeployedArtifact] = Field(
         default_factory=list,
-        description="deploy工具返回的全部产物入口；无法交付时为空列表",
+        description="deploy工具返回的全部产物入口；无法交付或回答问题时为空列表",
     )
-
-    @model_validator(mode="after")
-    def validate_artifacts(self) -> Self:
-        if self.status == "completed" and not self.artifacts:
-            raise ValueError("completed响应必须包含至少一个已部署产物")
-        if self.status == "cannot_deliver" and self.artifacts:
-            raise ValueError("cannot_deliver响应不应包含已部署产物")
-        return self
 
 
 model = init_chat_model(
@@ -112,14 +105,28 @@ system_prompt = """# 角色
 """
 
 
-agent = create_deep_agent(
-    model=model,
-    tools=tools,
-    backend=AliyunSandboxBackend(),
-    system_prompt=system_prompt,
-    response_format=ToolStrategy(
-        CodingAgentResponse,
-        tool_message_content="最终交付信息已生成。",
-    ),
-    skills=["/home/user/skills/"],
-)
+async def create_agent():
+    client = MultiServerMCPClient(
+        connections={
+            "langchain_mcp": {
+                "transport": "streamable_http",
+                "url": "https://docs.langchain.com/mcp",
+            }
+        },
+        tool_name_prefix=True,
+    )
+    mcp_tools = await client.get_tools()
+
+    agent = create_deep_agent(
+        model=model,
+        tools=[*tools, *mcp_tools],
+        backend=AliyunSandboxBackend(),
+        system_prompt=system_prompt,
+        response_format=ToolStrategy(
+            CodingAgentResponse,
+            tool_message_content="最终交付信息已生成。",
+        ),
+        skills=["/home/user/skills/"],
+    )
+
+    return agent

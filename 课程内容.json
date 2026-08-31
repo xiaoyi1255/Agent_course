@@ -30,7 +30,8 @@
     "文件读写权限控制",
     "后端路由",
     "多模态消息",
-    "skill中间件"
+    "skill中间件",
+    "MCP工具注入"
   ],
   "type": "录播",
   "status": "已上架",
@@ -117,6 +118,10 @@
     },
     {
       "title": "skill中间件",
+      "showIndex": true
+    },
+    {
+      "title": "MCP工具注入",
       "showIndex": true
     }
   ]
