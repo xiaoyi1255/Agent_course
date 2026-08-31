@@ -47,7 +47,8 @@
 	"Spring Data JPA",
 	"方法命名查询",
 	"@Query注解",
-	"分页与排序"	
+	"分页与排序",
+	"关联映射和查询"		
   ],
   "type": "录播",
   "status": "已上架",
@@ -158,6 +159,10 @@
     },
 	{
       "title": "Spring Data JPA高级查询",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Data JPA关联映射与实战",
       "showIndex": true
     }
   ]
