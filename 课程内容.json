@@ -48,7 +48,8 @@
 	"方法命名查询",
 	"@Query注解",
 	"分页与排序",
-	"关联映射和查询"		
+	"关联映射和查询",
+	"MyBatis"		
   ],
   "type": "录播",
   "status": "已上架",
@@ -163,6 +164,10 @@
     },
 	{
       "title": "Spring Data JPA关联映射与实战",
+      "showIndex": true
+    },
+	{
+      "title": "MyBatis 概述与 Spring Boot 集成",
       "showIndex": true
     }
   ]
