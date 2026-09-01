@@ -49,7 +49,9 @@
 	"@Query注解",
 	"分页与排序",
 	"关联映射和查询",
-	"MyBatis"		
+	"MyBatis",
+	"映射文件",
+	"动态SQL"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -168,6 +170,10 @@
     },
 	{
       "title": "MyBatis 概述与 Spring Boot 集成",
+      "showIndex": true
+    },
+	{
+      "title": "MyBatis 映射文件与动态 SQL",
       "showIndex": true
     }
   ]
