@@ -32,7 +32,9 @@
     "多模态消息",
     "skill中间件",
     "MCP工具注入",
-    "Memory中间件"
+    "Memory中间件",
+    "消息卸载",
+    "上下文摘要"
   ],
   "type": "录播",
   "status": "已上架",
@@ -127,6 +129,10 @@
     },
     {
       "title": "Memory中间件",
+      "showIndex": true
+    },
+    {
+      "title": "上下文压缩",
       "showIndex": true
     }
   ]

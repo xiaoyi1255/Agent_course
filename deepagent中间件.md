@@ -4,3 +4,4 @@
 | `HumanInTheLoopMiddleware` | 提供在调用工具前中断的能力         | ❌            |
 | `SkillsMiddleware`         | 提供skills能力                     | ✅            |
 | `MemoryMiddleware`         | 提供记忆能力                       | ✅            |
+| `SummarizationMiddleware`  | 提供上下文压缩的能力               | ✅            |
