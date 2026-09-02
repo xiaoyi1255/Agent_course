@@ -6,7 +6,7 @@
   },
   "graphs": {
     "conding_agent": "langchain_python.agents.coding_agent:agent",
-    "rubric_demo": "langchain_python.agents.demo.rubric_demo:agent"
+    "interpreter_demo": "langchain_python.agents.demo.interpreter_demo:agent"
   },
   "env": ".env"
 }
