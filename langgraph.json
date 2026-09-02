@@ -6,11 +6,7 @@
   },
   "graphs": {
     "conding_agent": "langchain_python.agents.coding_agent:agent",
-    "compress_demo1": "langchain_python.agents.demo.compress_demo1:agent",
-    "compress_demo2": "langchain_python.agents.demo.compress_demo2:agent",
-    "compress_demo3": "langchain_python.agents.demo.compress_demo3:agent",
-    "compress_demo4": "langchain_python.agents.demo.compress_demo4:agent",
-    "compress_demo5": "langchain_python.agents.demo.compress_demo5:agent"
+    "todo_demo": "langchain_python.agents.demo.todo_demo:agent"
   },
   "env": ".env"
 }
