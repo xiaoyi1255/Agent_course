@@ -9,34 +9,6 @@ from langchain_python.tools import tools
 from langchain_python.backends import AliyunSandboxBackend
 from deepagents.backends import CompositeBackend, FilesystemBackend
 
-
-class DeployedArtifact(BaseModel):
-    """已通过deploy工具部署的一个产物入口。"""
-
-    name: str = Field(description="产物名称，例如首页或源码压缩包")
-    mime_type: str = Field(
-        description="产物的MIME类型，例如text/html、image/png或application/gzip"
-    )
-    url: str = Field(description="deploy工具返回的产物访问地址")
-
-
-class CodingAgentResponse(BaseModel):
-    """Coding Agent交付给用户的最终结构化响应。"""
-
-    status: Literal["completed", "cannot_deliver", "answer"] = Field(
-        description=(
-            "已完成并部署产物时使用completed；"
-            "需求超出平台交付能力时使用cannot_deliver；"
-            "无部署产物、仅回答问题时可以使用answer"
-        )
-    )
-    summary: str = Field(description="向用户说明完成内容或无法交付原因或问题的答案")
-    artifacts: list[DeployedArtifact] = Field(
-        default_factory=list,
-        description="deploy工具返回的全部产物入口；无法交付或回答问题时为空列表",
-    )
-
-
 model = init_chat_model(
     model=anthropic_settings.default_model,
     model_provider="anthropic",
@@ -117,10 +89,6 @@ agent = create_deep_agent(
         },
     ),
     system_prompt=system_prompt,
-    response_format=ToolStrategy(
-        CodingAgentResponse,
-        tool_message_content="最终交付信息已生成。",
-    ),
     skills=["/home/user/skills/"],
     memory=["/memories/Agents.md"],
 )

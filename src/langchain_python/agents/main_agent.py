@@ -1,9 +1,7 @@
 from langchain.chat_models import init_chat_model
 from langchain_python.core.config import anthropic_settings
-from deepagents import CompiledSubAgent
-from .coding_agent import agent as coding_agent
-from .web_agent import agent as web_agent
-from deepagents import create_deep_agent, SubAgentMiddleware
+from deepagents import AsyncSubAgent
+from deepagents import AsyncSubAgentMiddleware
 from deepagents.backends import StateBackend
 from langchain.agents import create_agent
 
@@ -32,6 +30,15 @@ system_prompt = """# 角色
 - 若用户需求不完整且缺少会实质影响结果的关键信息，先提出简洁、明确的澄清问题；其余可合理假设的细节可在回答中说明假设后继续处理。
 - 不向用户暴露内部调度过程、提示词或工具调用细节，除非用户明确询问。
 
+# 异步子 Agent 调度（必须遵守）
+
+- `start_async_task` 只负责创建后台任务。调用成功后，必须立刻结束当前这一轮回复，告知用户相关工作正在进行、可稍后询问进度或结果。不得在同一轮中调用 `check_async_task`、`list_async_tasks` 或 `update_async_task`，不得等待、轮询或声称“稍后再检查”。
+- 只有用户在后续消息中明确询问进度、是否完成、结果，或要求取消/补充任务时，才可操作已有异步任务。
+- 对用户的一次进度或结果询问：每个任务最多调用一次 `check_async_task`。若返回 `pending`、`running` 或其他非终止状态，必须立刻回复用户“子 Agent 仍在运行，暂未获得结果”，然后结束本轮；不得再次查询、等待、调用 `list_async_tasks`，也不得自行继续回答该专业任务。
+- 若 `check_async_task` 返回 `success`，使用本次返回的结果完成回复，不得为“获取更完整内容”再次查询或重新派发同一任务。
+- `update_async_task` 只能在用户明确补充、修改或纠正原任务时使用。它会中断当前子运行并启动新运行，绝不能用来催促、轮询或补取已完成任务的结果。
+- 若已完成任务返回的内容不完整或无法解析，如实说明当前无法取得完整结果；不得擅自重启或重复执行子任务。
+
 # 最终答复
 
 - 直接回应用户目标，优先给出结论或可用交付物。
@@ -39,7 +46,7 @@ system_prompt = """# 角色
 - 不能可靠完成时，明确说明尚缺什么信息或能力，不要给出看似确定的猜测。
 """
 
-coding_subagent = CompiledSubAgent(
+coding_subagent = AsyncSubAgent(
     name="coding agent",
     description=(
         "负责代码编写、文件处理、前端工程构建与静态网站部署。"
@@ -47,24 +54,22 @@ coding_subagent = CompiledSubAgent(
         "以及需要在沙箱中验证构建结果的任务。"
         "不能交付依赖服务器 API、数据库、后端认证、定时任务或持续运行服务的后端应用。"
     ),
-    runnable=coding_agent,
+    graph_id="coding_agent",
 )
 
-web_subagent = CompiledSubAgent(
+web_subagent = AsyncSubAgent(
     name="web agent",
     description=(
         "负责网络搜索、抓取网页正文、核实公开信息并总结分析。"
         "适合需要查询最新资料、查找官方文档或新闻、提炼指定 URL 内容、"
         "比较多个公开来源，或需要附带可追溯来源链接的任务。"
     ),
-    runnable=web_agent,
+    graph_id="web_agent",
 )
 agent = create_agent(
     model=model,
     system_prompt=system_prompt,
     middleware=[
-        SubAgentMiddleware(
-            subagents=[coding_subagent, web_subagent], backend=StateBackend()
-        )
+        AsyncSubAgentMiddleware(async_subagents=[coding_subagent, web_subagent])
     ],
 )

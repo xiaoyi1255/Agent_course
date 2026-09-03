@@ -5,29 +5,6 @@ from pydantic import BaseModel, Field
 from langchain_python.core.config import anthropic_settings
 from langchain_python.tools import web_search, fetch_url, get_current_time
 
-
-class SearchSource(BaseModel):
-    """支撑检索结论的一条网页来源。"""
-
-    title: str = Field(description="网页标题；无标题时使用来源名称或简短说明")
-    url: str = Field(description="来源网页的完整 URL")
-    summary: str = Field(description="该来源中与用户问题直接相关的信息摘要")
-
-
-class WebAgentResponse(BaseModel):
-    """Web Agent 返回给用户的最终检索结果。"""
-
-    answer: str = Field(description="基于检索结果给出的直接、清晰的回答")
-    sources: list[SearchSource] = Field(
-        default_factory=list,
-        description="实际用于支撑回答的网页来源；无法找到可靠来源时为空列表",
-    )
-    limitations: str | None = Field(
-        default=None,
-        description="信息不足、来源互相矛盾、时效性或访问限制等需要向用户说明的限制；没有则为 null",
-    )
-
-
 model = init_chat_model(
     model=anthropic_settings.default_model,
     model_provider="anthropic",
@@ -61,8 +38,4 @@ agent = create_agent(
     model=model,
     tools=[web_search, fetch_url, get_current_time],
     system_prompt=system_prompt,
-    response_format=ToolStrategy(
-        WebAgentResponse,
-        tool_message_content="最终检索结果已生成。",
-    ),
 )
