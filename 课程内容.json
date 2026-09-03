@@ -39,7 +39,8 @@
     "验收和评审",
     "解释器",
     "多智能体设计模式",
-    "异步子代理"
+    "异步子代理",
+    "handoff模式"
   ],
   "type": "录播",
   "status": "已上架",
@@ -162,6 +163,10 @@
     },
     {
       "title": "异步子代理",
+      "showIndex": true
+    },
+    {
+      "title": "handoff模式",
       "showIndex": true
     }
   ]

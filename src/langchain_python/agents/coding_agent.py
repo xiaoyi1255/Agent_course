@@ -8,6 +8,7 @@ from langchain_python.core.config import anthropic_settings
 from langchain_python.tools import tools
 from langchain_python.backends import AliyunSandboxBackend
 from deepagents.backends import CompositeBackend, FilesystemBackend
+from langchain_python.tools.transfer_to import make_transfer_to
 
 model = init_chat_model(
     model=anthropic_settings.default_model,
@@ -79,7 +80,7 @@ system_prompt = """# 角色
 
 agent = create_deep_agent(
     model=model,
-    tools=tools,
+    tools=[*tools, make_transfer_to("coding_agent")],
     backend=CompositeBackend(
         default=AliyunSandboxBackend(),
         routes={

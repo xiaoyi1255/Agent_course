@@ -7,7 +7,8 @@
   "graphs": {
     "main_agent": "langchain_python.agents.main_agent:agent",
     "coding_agent": "langchain_python.agents.coding_agent:agent",
-    "web_agent": "langchain_python.agents.web_agent:agent"
+    "web_agent": "langchain_python.agents.web_agent:agent",
+    "handoff": "langchain_python.agents.handoff:agent"
   },
   "env": ".env"
 }

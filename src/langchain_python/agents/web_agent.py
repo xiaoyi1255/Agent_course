@@ -4,6 +4,7 @@ from langchain.chat_models import init_chat_model
 from pydantic import BaseModel, Field
 from langchain_python.core.config import anthropic_settings
 from langchain_python.tools import web_search, fetch_url, get_current_time
+from langchain_python.tools.transfer_to import make_transfer_to
 
 model = init_chat_model(
     model=anthropic_settings.default_model,
@@ -36,6 +37,6 @@ system_prompt = """# 角色
 
 agent = create_agent(
     model=model,
-    tools=[web_search, fetch_url, get_current_time],
+    tools=[web_search, fetch_url, get_current_time, make_transfer_to("web_agent")],
     system_prompt=system_prompt,
 )
