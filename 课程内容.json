@@ -49,9 +49,11 @@
 	"@Query注解",
 	"分页与排序",
 	"关联映射和查询",
-	"MyBatis",
-	"映射文件",
-	"动态SQL"	
+	"MyBatis整体架构",
+	"MyBatis映射文件",
+	"MyBatis动态SQL",
+	"MyBatis分页插件",
+	"MyBatis缓存机制"
   ],
   "type": "录播",
   "status": "已上架",
@@ -174,6 +176,10 @@
     },
 	{
       "title": "MyBatis 映射文件与动态 SQL",
+      "showIndex": true
+    },
+	{
+      "title": "MyBatis 高级特性",
       "showIndex": true
     }
   ]
