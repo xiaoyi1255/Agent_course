@@ -154,6 +154,10 @@
     {
       "title": "多智能体",
       "showIndex": true
+    },
+    {
+      "title": "SubAgent模式",
+      "showIndex": true
     }
   ]
 }
