@@ -40,7 +40,8 @@
     "解释器",
     "多智能体设计模式",
     "异步子代理",
-    "handoff模式"
+    "handoff模式",
+    "路由模式"
   ],
   "type": "录播",
   "status": "已上架",
@@ -167,6 +168,10 @@
     },
     {
       "title": "handoff模式",
+      "showIndex": true
+    },
+    {
+      "title": "路由模式",
       "showIndex": true
     }
   ]
