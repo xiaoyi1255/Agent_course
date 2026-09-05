@@ -53,7 +53,8 @@
 	"MyBatis映射文件",
 	"MyBatis动态SQL",
 	"MyBatis分页插件",
-	"MyBatis缓存机制"
+	"MyBatis缓存机制",
+	"MyBatis-Plus"
   ],
   "type": "录播",
   "status": "已上架",
@@ -180,6 +181,10 @@
     },
 	{
       "title": "MyBatis 高级特性",
+      "showIndex": true
+    },
+	{
+      "title": "MyBatis-Plus 概述与快速上手",
       "showIndex": true
     }
   ]
