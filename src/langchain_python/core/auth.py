@@ -1,26 +1,13 @@
 from typing import Never
 
 from langgraph_sdk import Auth
+from .mock_user import MOCK_USER
 
 auth = Auth()
 
 
 def _raise_invalid_token() -> Never:
     raise Auth.exceptions.HTTPException(status_code=401, detail="invalid token")
-
-
-MOCK_USER: dict[str, Auth.types.MinimalUserDict] = {
-    "user_1": {
-        "identity": "user_id_001",  # 必填
-        "display_name": "铁锤",  # 可选
-        "permissions": ["thread:create", "assistant:create"],  # 可选
-    },
-    "user_2": {
-        "identity": "user_id_002",  # 必填
-        "display_name": "丧彪",  # 可选
-        "permissions": ["thread:create", "assistant:create"],  # 可选
-    },
-}
 
 
 @auth.authenticate
@@ -38,3 +25,11 @@ async def authenticate(
         _raise_invalid_token()
 
     return MOCK_USER[token]
+
+
+@auth.on
+async def authorization(ctx: Auth.types.AuthContext, value: dict):
+    permission = f"{ctx.resource}:{ctx.action}"
+    if permission not in ctx.permissions:
+        return False
+    return True
