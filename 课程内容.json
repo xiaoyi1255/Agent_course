@@ -54,7 +54,9 @@
 	"MyBatis动态SQL",
 	"MyBatis分页插件",
 	"MyBatis缓存机制",
-	"MyBatis-Plus"
+	"MyBatis-Plus",
+	"MyBatis-Plus条件构造器",
+	"MyBatis-Plus分页插件"
   ],
   "type": "录播",
   "status": "已上架",
@@ -185,6 +187,10 @@
     },
 	{
       "title": "MyBatis-Plus 概述与快速上手",
+      "showIndex": true
+    },
+	{
+      "title": "MyBatis-Plus 条件构造器与分页插件",
       "showIndex": true
     }
   ]
