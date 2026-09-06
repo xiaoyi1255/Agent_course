@@ -11,5 +11,9 @@
     "handoff": "langchain_python.agents.handoff:agent",
     "router": "langchain_python.agents.router_demo.router:agent"
   },
-  "env": ".env"
+  "env": ".env",
+  "auth": {
+    "path": "langchain_python.core.auth:auth",
+    "disable_studio_auth": true
+  }
 }

@@ -178,6 +178,10 @@
     {
       "title": "课程总结",
       "showIndex": true
+    },
+    {
+      "title": "[补充]身份认证",
+      "showIndex": true
     }
   ]
 }
