@@ -27,9 +27,31 @@ async def authenticate(
     return MOCK_USER[token]
 
 
+@auth.on.store
+async def on_store(ctx: Auth.types.AuthContext, value: dict):
+    permission = f"{ctx.resource}:{ctx.action}"
+    if permission not in ctx.permissions:
+        return False
+    namespace = tuple(value["namespace"]) if value["namespace"] else ()
+    if not namespace or namespace[0] != ctx.user.identity:
+        return False
+    return True
+
+
+@auth.on.assistants
+async def on_assistants(ctx: Auth.types.AuthContext, value: dict):
+    permission = f"{ctx.resource}:{ctx.action}"
+    if permission not in ctx.permissions:
+        return False
+    return True
+
+
 @auth.on
 async def authorization(ctx: Auth.types.AuthContext, value: dict):
     permission = f"{ctx.resource}:{ctx.action}"
     if permission not in ctx.permissions:
         return False
-    return True
+    metadata = value.setdefault("metadata", {})
+    metadata["owner"] = ctx.user.identity
+
+    return {"owner": ctx.user.identity}
