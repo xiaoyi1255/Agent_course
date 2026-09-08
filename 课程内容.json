@@ -56,7 +56,10 @@
 	"MyBatis缓存机制",
 	"MyBatis-Plus",
 	"MyBatis-Plus条件构造器",
-	"MyBatis-Plus分页插件"
+	"MyBatis-Plus分页插件",
+	"MyBatis-Plus通用Service组件",
+	"MyBatis-Plus乐观锁",
+	"MyBatis-Plus代码生成器"
   ],
   "type": "录播",
   "status": "已上架",
@@ -191,6 +194,10 @@
     },
 	{
       "title": "MyBatis-Plus 条件构造器与分页插件",
+      "showIndex": true
+    },
+	{
+      "title": "MyBatis-Plus 扩展",
       "showIndex": true
     }
   ]
