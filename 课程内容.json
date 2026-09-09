@@ -59,7 +59,9 @@
 	"MyBatis-Plus分页插件",
 	"MyBatis-Plus通用Service组件",
 	"MyBatis-Plus乐观锁",
-	"MyBatis-Plus代码生成器"
+	"MyBatis-Plus代码生成器",,
+	"缓存"
+	"Spring Cache"
   ],
   "type": "录播",
   "status": "已上架",
@@ -198,6 +200,10 @@
     },
 	{
       "title": "MyBatis-Plus 扩展",
+      "showIndex": true
+    },
+	{
+      "title": "缓存概述与 Spring Cache 入门",
       "showIndex": true
     }
   ]
