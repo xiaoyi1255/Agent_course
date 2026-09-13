@@ -62,7 +62,9 @@
 	"MyBatis-Plus代码生成器",
 	"本地缓存",
 	"Spring Cache架构",
-	"Spring Cache注解"
+	"Spring Cache注解",
+	"CacheManager",
+	"Caffeine本地缓存"
   ],
   "type": "录播",
   "status": "已上架",
@@ -209,6 +211,10 @@
     },
 	{
       "title": "Spring Cache 核心注解详解",
+      "showIndex": true
+    },
+	{
+      "title": "缓存管理器与缓存存储配置",
       "showIndex": true
     }
   ]
