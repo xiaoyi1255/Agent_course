@@ -64,7 +64,9 @@
 	"Spring Cache架构",
 	"Spring Cache注解",
 	"CacheManager",
-	"Caffeine本地缓存"
+	"Caffeine本地缓存",
+	"缓存注解高级特性",
+	"自定义缓存键"
   ],
   "type": "录播",
   "status": "已上架",
@@ -215,6 +217,10 @@
     },
 	{
       "title": "缓存管理器与缓存存储配置",
+      "showIndex": true
+    },
+	{
+      "title": "缓存注解高级特性",
       "showIndex": true
     }
   ]
