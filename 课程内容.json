@@ -72,7 +72,9 @@
 	"缓存穿透",
 	"缓存击穿",
 	"缓存雪崩",
-	"缓存一致性"
+	"缓存一致性",
+	"异步处理",
+	"Spring Async"
   ],
   "type": "录播",
   "status": "已上架",
@@ -235,6 +237,10 @@
     },
 	{
       "title": "缓存核心问题与最佳实践",
+      "showIndex": true
+    },
+	{
+      "title": "异步处理概述与 Spring Async 入门",
       "showIndex": true
     }
   ]
