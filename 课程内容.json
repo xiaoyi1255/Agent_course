@@ -74,7 +74,9 @@
 	"缓存雪崩",
 	"缓存一致性",
 	"异步处理",
-	"Spring Async"
+	"Spring Async",
+	"任务执行器",
+	"异步线程池"
   ],
   "type": "录播",
   "status": "已上架",
@@ -241,6 +243,10 @@
     },
 	{
       "title": "异步处理概述与 Spring Async 入门",
+      "showIndex": true
+    },
+	{
+      "title": "任务执行器配置与线程池管理",
       "showIndex": true
     }
   ]
