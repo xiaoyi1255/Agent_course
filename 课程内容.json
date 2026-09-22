@@ -76,7 +76,10 @@
 	"异步处理",
 	"Spring Async",
 	"任务执行器",
-	"异步线程池"
+	"异步线程池",
+	"异步返回值",
+	"CompletableFuture",
+	"异步异常处理"
   ],
   "type": "录播",
   "status": "已上架",
@@ -247,6 +250,10 @@
     },
 	{
       "title": "任务执行器配置与线程池管理",
+      "showIndex": true
+    },
+	{
+      "title": "异步方法返回值与异常处理",
       "showIndex": true
     }
   ]
