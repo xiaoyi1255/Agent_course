@@ -81,7 +81,10 @@
 	"CompletableFuture",
 	"异步异常处理",
 	"事件驱动架构",
-	"Spring异步事件"
+	"Spring异步事件",
+	"Web异步处理",
+	"WebAsyncTask"
+	
   ],
   "type": "录播",
   "status": "已上架",
@@ -260,6 +263,10 @@
     },
 	{
       "title": "异步事件与 ApplicationEvent",
+      "showIndex": true
+    },
+	{
+      "title": "Web 异步处理",
       "showIndex": true
     }
   ]
