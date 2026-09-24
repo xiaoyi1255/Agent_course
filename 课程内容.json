@@ -83,7 +83,9 @@
 	"事件驱动架构",
 	"Spring异步事件",
 	"Web异步处理",
-	"WebAsyncTask"
+	"WebAsyncTask",
+	"调度任务",
+	"TaskScheduler"
 	
   ],
   "type": "录播",
@@ -267,6 +269,10 @@
     },
 	{
       "title": "Web 异步处理",
+      "showIndex": true
+    },
+	{
+      "title": "TaskScheduler 调度器",
       "showIndex": true
     }
   ]
