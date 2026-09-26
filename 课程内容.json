@@ -85,8 +85,8 @@
 	"Web异步处理",
 	"WebAsyncTask",
 	"调度任务",
-	"TaskScheduler"
-	
+	"TaskScheduler",
+	"@Scheduled注解"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -273,6 +273,10 @@
     },
 	{
       "title": "TaskScheduler 调度器",
+      "showIndex": true
+    },
+	{
+      "title": "@Scheduled 注解应用",
       "showIndex": true
     }
   ]
