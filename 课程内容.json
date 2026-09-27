@@ -86,7 +86,8 @@
 	"WebAsyncTask",
 	"调度任务",
 	"TaskScheduler",
-	"@Scheduled注解"	
+	"@Scheduled注解"	,
+	"Cron表达式解"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -277,6 +278,10 @@
     },
 	{
       "title": "@Scheduled 注解应用",
+      "showIndex": true
+    },
+	{
+      "title": "Cron 表达式与调度综合实战",
       "showIndex": true
     }
   ]
