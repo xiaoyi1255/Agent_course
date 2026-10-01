@@ -86,8 +86,10 @@
 	"WebAsyncTask",
 	"调度任务",
 	"TaskScheduler",
-	"@Scheduled注解"	,
-	"Cron表达式解"	
+	"@Scheduled注解",
+	"Cron表达式",
+	"批处理机制",
+	"Spring Batch"		
   ],
   "type": "录播",
   "status": "已上架",
@@ -282,6 +284,10 @@
     },
 	{
       "title": "Cron 表达式与调度综合实战",
+      "showIndex": true
+    },
+	{
+      "title": "批处理机制与 Spring Batch 快速入门",
       "showIndex": true
     }
   ]
