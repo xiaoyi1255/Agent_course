@@ -89,7 +89,10 @@
 	"@Scheduled注解",
 	"Cron表达式",
 	"批处理机制",
-	"Spring Batch"		
+	"Spring Batch",
+	"ItemReader",
+	"ItemProcessor",
+	"ItemWriter"		
   ],
   "type": "录播",
   "status": "已上架",
@@ -288,6 +291,10 @@
     },
 	{
       "title": "批处理机制与 Spring Batch 快速入门",
+      "showIndex": true
+    },
+	{
+      "title": "ItemReader、Processor和Writer 实战",
       "showIndex": true
     }
   ]
