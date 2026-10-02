@@ -92,7 +92,9 @@
 	"Spring Batch",
 	"ItemReader",
 	"ItemProcessor",
-	"ItemWriter"		
+	"ItemWriter",
+	"JobRepository",
+	"批处理元数据"		
   ],
   "type": "录播",
   "status": "已上架",
@@ -295,6 +297,10 @@
     },
 	{
       "title": "ItemReader、Processor和Writer 实战",
+      "showIndex": true
+    },
+	{
+      "title": "JobRepository 与作业元数据管理",
       "showIndex": true
     }
   ]
