@@ -94,7 +94,10 @@
 	"ItemProcessor",
 	"ItemWriter",
 	"JobRepository",
-	"批处理元数据"		
+	"批处理元数据",
+	"批处理跳过处理",
+	"批处理重试机制",
+	"批处理断点续传"			
   ],
   "type": "录播",
   "status": "已上架",
@@ -301,6 +304,10 @@
     },
 	{
       "title": "JobRepository 与作业元数据管理",
+      "showIndex": true
+    },
+	{
+      "title": "批处理异常处理与重启机制",
       "showIndex": true
     }
   ]
