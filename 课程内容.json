@@ -99,7 +99,9 @@
 	"批处理重试机制",
 	"批处理断点续传",
 	"批处理监听器",
-	"批处理集成任务调度"		
+	"批处理集成任务调度",
+	"系统监控",
+	"Spring Boot Actuator"		
   ],
   "type": "录播",
   "status": "已上架",
@@ -314,6 +316,10 @@
     },
 	{
       "title": "批处理监听器与任务调度",
+      "showIndex": true
+    },
+	{
+      "title": "Actuator 入门与常用端点",
       "showIndex": true
     }
   ]
