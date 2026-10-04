@@ -101,8 +101,10 @@
 	"批处理监听器",
 	"批处理集成任务调度",
 	"系统监控",
-	"Spring Boot Actuator"	,
-	"健康检查和健康指示器"	
+	"Spring Boot Actuator",
+	"健康检查和健康指示器",
+	"指标监控",
+	"Micrometer"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -325,6 +327,10 @@
     },
 	{
       "title": "健康检查与自定义健康指示器",
+      "showIndex": true
+    },
+	{
+      "title": "指标监控与 Micrometer",
       "showIndex": true
     }
   ]
