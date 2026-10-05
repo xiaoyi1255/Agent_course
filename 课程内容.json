@@ -104,7 +104,8 @@
 	"Spring Boot Actuator",
 	"健康检查和健康指示器",
 	"指标监控",
-	"Micrometer"	
+	"Micrometer",
+	"Spring Boot Admin"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -331,6 +332,10 @@
     },
 	{
       "title": "指标监控与 Micrometer",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Boot Admin 可视化监控",
       "showIndex": true
     }
   ]
