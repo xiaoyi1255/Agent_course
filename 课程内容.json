@@ -105,7 +105,9 @@
 	"健康检查和健康指示器",
 	"指标监控",
 	"Micrometer",
-	"Spring Boot Admin"	
+	"Spring Boot Admin",
+	"Spring Boot测试体系",
+	"JUnit"
   ],
   "type": "录播",
   "status": "已上架",
@@ -336,6 +338,10 @@
     },
 	{
       "title": "Spring Boot Admin 可视化监控",
+      "showIndex": true
+    },
+	{
+      "title": "测试概述与 JUnit 5 基础",
       "showIndex": true
     }
   ]
