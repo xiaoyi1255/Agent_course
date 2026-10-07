@@ -107,7 +107,9 @@
 	"Micrometer",
 	"Spring Boot Admin",
 	"Spring Boot测试体系",
-	"JUnit"
+	"JUnit",
+	"Mock测试机制",
+	"Mockito"
   ],
   "type": "录播",
   "status": "已上架",
@@ -342,6 +344,10 @@
     },
 	{
       "title": "测试概述与 JUnit 5 基础",
+      "showIndex": true
+    },
+	{
+      "title": "Mockito 与单元测试",
       "showIndex": true
     }
   ]
