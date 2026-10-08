@@ -18,6 +18,7 @@ class CategoryService(BaseService):
         self.db.add(category)
         await self.db.flush()
         await self.db.refresh(category)
+        await self.db.commit()
         return CategoryResponse.model_validate(category)
 
     async def get_category(
@@ -71,6 +72,7 @@ class CategoryService(BaseService):
 
         await self.db.flush()
         await self.db.refresh(category)
+        await self.db.commit()
         return CategoryResponse.model_validate(category)
 
     async def delete_category(self, category_id: int) -> bool:
@@ -80,6 +82,7 @@ class CategoryService(BaseService):
             return False
         await self.db.delete(category)
         await self.db.flush()
+        await self.db.commit()
         return True
 
     async def _get_category_orm(self, category_id: int) -> Category | None:

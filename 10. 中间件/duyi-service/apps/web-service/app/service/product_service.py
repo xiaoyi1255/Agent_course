@@ -43,6 +43,7 @@ class ProductService(BaseService):
 
         result = await self.get_product(product.id)
         assert result is not None
+        await self.db.commit()
         return result
 
     async def get_product(self, product_id: int) -> ProductResponse | None:
@@ -133,6 +134,7 @@ class ProductService(BaseService):
                     ) from e
 
         await self.db.flush()
+        await self.db.commit()
         # 重新加载，确保返回的 DTO 包含最新的关联数据
         return await self.get_product(product_id)
 
@@ -143,6 +145,7 @@ class ProductService(BaseService):
             return False
         await self.db.delete(product)
         await self.db.flush()
+        await self.db.commit()
         return True
 
     async def _get_product_orm(self, product_id: int) -> Product | None:
