@@ -41,6 +41,7 @@ def get_session_factory() -> async_sessionmaker[AsyncSession]:
     return _session_factory
 
 
-async def get_db() -> AsyncGenerator[AsyncSession]:
-    async with get_session_factory().begin() as session:
+async def get_db():
+    session_factory = get_session_factory()
+    async with session_factory() as session:               # 只管理生命周期，commit交给 service
         yield session

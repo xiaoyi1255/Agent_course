@@ -140,7 +140,9 @@ async def async_client():
 
     async with AsyncClient(base_url=f"http://localhost:{TEST_SERVER_PORT}") as client:
         yield client
-
+    # windows同学可选：去掉每个测试 AsyncClient 创建时的 SSL 证书加载（每个耗时1.35s）
+    # async with AsyncClient(base_url=f"http://localhost:{TEST_SERVER_PORT}",verify=False) as client:
+    #         yield client
 
 @pytest.fixture(autouse=True)
 async def cleanup_db(async_client):
@@ -161,4 +163,9 @@ async def cleanup_db(async_client):
             await conn.execute(
                 text(f'TRUNCATE TABLE "{table.name}" RESTART IDENTITY CASCADE')
             )
+            
+    # window同学用可选 DELETE 而非 TRUNCATE： TRUNCATE 每次约 180ms，DELETE 仅约 10ms
+    # async with engine.begin() as conn:
+    #     for table in reversed(Base.metadata.sorted_tables):
+    #         await conn.execute(table.delete())        
     await engine.dispose()
