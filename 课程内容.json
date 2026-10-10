@@ -109,7 +109,9 @@
 	"Spring Boot测试体系",
 	"JUnit",
 	"Mock测试机制",
-	"Mockito"
+	"Mockito",
+	"Web层测试",
+	"@WebMvcTest"
   ],
   "type": "录播",
   "status": "已上架",
@@ -348,6 +350,10 @@
     },
 	{
       "title": "Mockito 与单元测试",
+      "showIndex": true
+    },
+	{
+      "title": "Web 层测试：@WebMvcTest",
       "showIndex": true
     }
   ]
