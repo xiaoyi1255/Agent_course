@@ -111,7 +111,9 @@
 	"Mock测试机制",
 	"Mockito",
 	"Web层测试",
-	"@WebMvcTest"
+	"@WebMvcTest注解",
+	"数据层测试",
+	"@MybatisPlusTest注解"
   ],
   "type": "录播",
   "status": "已上架",
@@ -354,6 +356,10 @@
     },
 	{
       "title": "Web 层测试：@WebMvcTest",
+      "showIndex": true
+    },
+	{
+      "title": "数据层测试：@MybatisPlusTest",
       "showIndex": true
     }
   ]
