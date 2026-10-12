@@ -113,7 +113,9 @@
 	"Web层测试",
 	"@WebMvcTest注解",
 	"数据层测试",
-	"@MybatisPlusTest注解"
+	"@MybatisPlusTest注解",
+	"端到端集成测试",
+	"@SpringBootTest注解"
   ],
   "type": "录播",
   "status": "已上架",
@@ -360,6 +362,10 @@
     },
 	{
       "title": "数据层测试：@MybatisPlusTest",
+      "showIndex": true
+    },
+	{
+      "title": "端到端集成测试：@SpringBootTest",
       "showIndex": true
     }
   ]
