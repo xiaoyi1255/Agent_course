@@ -7,12 +7,17 @@
   "skills": [
 	"微服务架构",
 	"Spring Cloud Alibaba"
+
   ],
   "type": "录播",
   "status": "已上架",
   "catalog": [
     {
       "title": "课程导言",
+      "showIndex": true
+    },
+	{
+      "title": "微服务架构与案例系统初始化",
       "showIndex": true
     }
   ]
