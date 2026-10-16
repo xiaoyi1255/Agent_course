@@ -1,5 +1,5 @@
 {
-  "title": "Spring Cloud Alibaba微服务架构",
+  "title": "Spring Cloud Alibaba",
   "author": "郑天民",
   "description": "面向全栈应用开发，这门Spring Cloud Alibaba课程精心提炼了必备的Spring Cloud Alibaba生态技术栈。以微服务架构与治理思想为纲，以项目实战为轴，让您充分拥抱AI Coding时代，用Spring Cloud Alibaba技术栈从容应对分布式、云原生与全栈开发需求。",
   "playerPath": "AI大全栈 / Java / Spring Cloud Alibaba",
@@ -7,7 +7,6 @@
   "skills": [
 	"微服务架构",
 	"Spring Cloud Alibaba"
-
   ],
   "type": "录播",
   "status": "已上架",
@@ -18,6 +17,10 @@
     },
 	{
       "title": "微服务架构与案例系统初始化",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Cloud Alibaba技术栈集成",
       "showIndex": true
     }
   ]
