@@ -6,7 +6,9 @@
   "resourceUrl": "gitee.com/dev-edu/spring-cloud",
   "skills": [
 	"微服务架构",
-	"Spring Cloud Alibaba"
+	"Spring Cloud Alibaba",
+	"微服务拆分",
+	"服务接口设计"
   ],
   "type": "录播",
   "status": "已上架",
@@ -21,6 +23,10 @@
     },
 	{
       "title": "Spring Cloud Alibaba技术栈集成",
+      "showIndex": true
+    },
+	{
+      "title": "微服务拆分与接口设计",
       "showIndex": true
     }
   ]
