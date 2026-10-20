@@ -8,7 +8,8 @@
 	"微服务架构",
 	"Spring Cloud Alibaba",
 	"微服务拆分",
-	"服务接口设计"
+	"服务接口设计",
+	"公共模块设计"
   ],
   "type": "录播",
   "status": "已上架",
@@ -27,6 +28,10 @@
     },
 	{
       "title": "微服务拆分与接口设计",
+      "showIndex": true
+    },
+	{
+      "title": "公共模块建设",
       "showIndex": true
     }
   ]
