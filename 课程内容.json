@@ -9,8 +9,10 @@
 	"Spring Cloud Alibaba",
 	"微服务拆分",
 	"服务接口设计",
-	"公共模块设计",
-	"Nacos"
+	"公共模块设计",,
+	"微服务注册中心",
+	"Nacos",
+	"Nacos集群部署"
   ],
   "type": "录播",
   "status": "已上架",
@@ -37,6 +39,10 @@
     },
 	{
       "title": "Nacos部署与快速上手",
+      "showIndex": true
+    },
+	{
+      "title": "Nacos高可用集群搭建",
       "showIndex": true
     }
   ]
