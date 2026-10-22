@@ -12,7 +12,8 @@
 	"公共模块设计",,
 	"微服务注册中心",
 	"Nacos",
-	"Nacos集群部署"
+	"Nacos集群部署",
+	"Nacos服务注册"
   ],
   "type": "录播",
   "status": "已上架",
@@ -43,6 +44,10 @@
     },
 	{
       "title": "Nacos高可用集群搭建",
+      "showIndex": true
+    },
+	{
+      "title": "图书服务注册到Nacos",
       "showIndex": true
     }
   ]
