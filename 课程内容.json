@@ -13,7 +13,9 @@
 	"微服务注册中心",
 	"Nacos",
 	"Nacos集群部署",
-	"Nacos服务注册"
+	"Nacos服务注册",
+	"注册配置共享",
+	"服务注册高级特性"
   ],
   "type": "录播",
   "status": "已上架",
@@ -48,6 +50,10 @@
     },
 	{
       "title": "图书服务注册到Nacos",
+      "showIndex": true
+    },
+	{
+      "title": "用户与订单服务注册",
       "showIndex": true
     }
   ]
