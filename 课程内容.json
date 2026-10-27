@@ -17,7 +17,9 @@
 	"注册配置共享",
 	"服务注册高级特性",
 	"服务发现",
-	"DiscoveryClient"
+	"DiscoveryClient",
+	"Nacos分级模型",
+	"Namespace环境隔离"
   ],
   "type": "录播",
   "status": "已上架",
@@ -60,6 +62,10 @@
     },
 	{
       "title": "Nacos服务发现实战",
+      "showIndex": true
+    },
+	{
+      "title": "Nacos分级模型与Namespace环境隔离",
       "showIndex": true
     }
   ]
