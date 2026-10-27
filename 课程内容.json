@@ -19,7 +19,9 @@
 	"服务发现",
 	"DiscoveryClient",
 	"Nacos分级模型",
-	"Namespace环境隔离"
+	"Namespace环境隔离",
+	"Group服务分组",
+	"Nacos多环境切换"
   ],
   "type": "录播",
   "status": "已上架",
@@ -66,6 +68,10 @@
     },
 	{
       "title": "Nacos分级模型与Namespace环境隔离",
+      "showIndex": true
+    },
+	{
+      "title": "Nacos Group分组与多环境切换",
       "showIndex": true
     }
   ]
