@@ -69,11 +69,11 @@
     "对比Skill和MCP",
     "子代理",
     "Sub Agent",
-    "Prompt Engeering",
-    "Context Engeering",
-    "Harness Engeering",
-    "Loop Engeering",
-    "Graph Engeering"
+    "Prompt Engineering",
+    "Context Engineering",
+    "Harness Engineering",
+    "Loop Engineering",
+    "Graph Engineering"
   ],
   "type": "录播",
   "status": "已上架",
@@ -195,23 +195,23 @@
       "showIndex": true
     },
     {
-      "title": "Prompt Engeering",
+      "title": "Prompt Engineering",
       "showIndex": true
     },
     {
-      "title": "Context Engeering",
+      "title": "Context Engineering",
       "showIndex": true
     },
     {
-      "title": "Harness Engeering",
+      "title": "Harness Engineering",
       "showIndex": true
     },
     {
-      "title": "Loop Engeering",
+      "title": "Loop Engineering",
       "showIndex": true
     },
     {
-      "title": "Graph Engeering",
+      "title": "Graph Engineering",
       "showIndex": true
     }
   ]
