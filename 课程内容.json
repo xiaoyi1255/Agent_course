@@ -21,7 +21,9 @@
 	"Nacos分级模型",
 	"Namespace环境隔离",
 	"Group服务分组",
-	"Nacos多环境切换"
+	"Nacos多环境切换",
+	"Nacos元数据",
+	"Nacos权重与路由"
   ],
   "type": "录播",
   "status": "已上架",
@@ -72,6 +74,10 @@
     },
 	{
       "title": "Nacos Group分组与多环境切换",
+      "showIndex": true
+    },
+	{
+      "title": "Nacos权重路由",
       "showIndex": true
     }
   ]
