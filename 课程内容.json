@@ -23,7 +23,8 @@
 	"Group服务分组",
 	"Nacos多环境切换",
 	"Nacos元数据",
-	"Nacos权重与路由"
+	"Nacos权重与路由",
+	"Nacos API和SDK"
   ],
   "type": "录播",
   "status": "已上架",
@@ -78,6 +79,10 @@
     },
 	{
       "title": "Nacos权重路由",
+      "showIndex": true
+    },
+	{
+      "title": "Nacos API 专题",
       "showIndex": true
     }
   ]
