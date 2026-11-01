@@ -24,7 +24,8 @@
 	"Nacos多环境切换",
 	"Nacos元数据",
 	"Nacos权重与路由",
-	"Nacos API和SDK"
+	"Nacos API和SDK",
+	"OpenFeign"
   ],
   "type": "录播",
   "status": "已上架",
@@ -83,6 +84,10 @@
     },
 	{
       "title": "Nacos API 专题",
+      "showIndex": true
+    },
+	{
+      "title": "OpenFeign快速上手",
       "showIndex": true
     }
   ]
