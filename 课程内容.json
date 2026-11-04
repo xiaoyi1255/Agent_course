@@ -25,7 +25,9 @@
 	"Nacos元数据",
 	"Nacos权重与路由",
 	"Nacos API和SDK",
-	"OpenFeign"
+	"远程调用和OpenFeign",
+	"@FeignClient注解",
+	"Feign接口继承"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -88,6 +90,10 @@
     },
 	{
       "title": "OpenFeign快速上手",
+      "showIndex": true
+    },
+	{
+      "title": "OpenFeign核心注解详解",
       "showIndex": true
     }
   ]
