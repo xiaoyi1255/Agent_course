@@ -1,80 +1,63 @@
 {
   "title": "Linux与运维基础实战",
-  "author": "",
+  "author": "Sunny",
   "description": "",
   "playerPath": "AI大全栈 / 云计算 / Linux与运维基础实战",
   "resourceUrl": "https://gitee.com/dev-edu/linux-core",
   "skills": [
-    "索引",
-    "规格化",
-    "切片",
-    "检索",
-    "相似度",
-    "生成",
-    "来源引用",
-    "索引流水线",
-    "飞书开放平台",
-    "数据归一化",
-    "构建飞书文档树",
-    "文档图片的处理",
-    "OCR提取文字",
-    "使用视觉模型提取图片信息",
-    "文档结构化切片",
-    "保留切片父子关系",
-    "文本切片",
-    "表格切片",
-    "Document Loader",
-    "Text Loader",
-    "CSV Loader",
-    "PDF Loader",
-    "Markdown Loader",
-    "文本切片工具",
-    "Embedding模型选型",
-    "创建Embedding模型",
-    "Milvus环境搭建",
-    "Attu",
-    "Milvus DDL",
-    "Milvus DML",
-    "Milvus DQL",
-    "Attu使用技巧",
-    "分析器",
-    "全文检索",
-    "BM25",
-    "稠密向量",
-    "稀疏向量",
-    "倒排索引",
-    "词频统计",
-    "逆文档频率",
-    "VectorStore",
-    "Bug修复",
-    "LangGraph实现索引流水线",
-    "多路召回",
-    "融合排序",
-    "Rerank",
-    "RRF",
-    "Weighted",
-    "LLM Reranker",
-    "封装检索器",
-    "基于检索结果的内容生成",
-    "恢复图片展示",
-    "格式化输出",
-    "召回率",
-    "准确率",
-    "RAG评估指标",
-    "Agentic RAG",
-    "飞书消息接口",
-    "飞书卡片",
-    "接入Agent到飞书",
-    "数据源归一化",
-    "权限控制",
-    "索引实时更新",
-    "Graph RAG",
-    "Graph RAG Community",
-    "图社区报告",
-    "Graph RAG Basic Search",
-    "Graph RAG Local Search",
-    "Graph RAG Global Search"
-  ],
+    "Linux内核",
+    "Linux发行版",
+    "Rocky Linux",
+    "VMware",
+    "Linux系统安装",
+    "SSH远程连接",
+    "Linux目录结构",
+    "文件与目录管理",
+    "文件内容查看",
+    "tail日志跟踪",
+    "grep文本检索",
+    "find文件查找",
+    "nano文本编辑",
+    "文件备份与恢复",
+    "tar打包与压缩",
+    "dnf软件包管理",
+    "rpm软件包查询",
+    "ps进程查看",
+    "kill进程控制",
+    "systemctl服务管理",
+    "journalctl日志查询",
+    "Linux文件权限",
+    "chmod权限修改",
+    "chown所有权管理",
+    "curl",
+    "HTTP状态码",
+    "ss端口查询",
+    "firewalld防火墙配置",
+    "Load Average",
+    "top性能监控",
+    "CPU使用率分析",
+    "free内存分析",
+    "Swap交换空间",
+    "df磁盘空间分析",
+    "du目录空间统计",
+    "vmstat性能分析",
+    "iostat磁盘IO分析",
+    "IO等待分析",
+    "lsof文件分析",
+    "ulimit资源限制",
+    "dmesg内核日志分析",
+    "OOM故障排查",
+    "Shell脚本编写",
+    "Bash",
+    "Shell变量与环境变量",
+    "Shell位置参数",
+    "Shell退出状态码",
+    "if条件判断",
+    "for与while循环",
+    "Shell函数",
+    "管道与重定向",
+    "awk文本处理"
+],
   "type": "录播",
   "status": "已上架",
   "catalog": [
@@ -83,179 +66,131 @@
       "showIndex": true
     },
     {
-      "title": "RAG系统概览",
+      "title": "Linux历史和版本介绍",
       "showIndex": true
     },
     {
-      "title": "RAG完整流程",
+      "title": "安装虚拟机",
       "showIndex": true
     },
     {
-      "title": "索引流水线",
+      "title": "配置虚拟机",
       "showIndex": true
     },
     {
-      "title": "飞书开放平台",
+      "title": "安装Rocky Linux",
       "showIndex": true
     },
     {
-      "title": "飞书公开API",
+      "title": "远程连接Rocky Linux",
       "showIndex": true
     },
     {
-      "title": "数据归一化",
+      "title": "Linux目录解释&环境准备",
       "showIndex": true
     },
     {
-      "title": "构建飞书文档树",
+      "title": "基础命令 - 查看",
       "showIndex": true
     },
     {
-      "title": "文档图片的处理",
+      "title": "基础命令 - 搜索",
       "showIndex": true
     },
     {
-      "title": "OCR提取文字",
+      "title": "基础命令 - 文件",
       "showIndex": true
     },
     {
-      "title": "使用视觉模型提取图片信息",
+      "title": "基础命令 - 打包压缩",
       "showIndex": true
     },
     {
-      "title": "文档结构化切片",
+      "title": "核心命令 - 软件安装",
       "showIndex": true
     },
     {
-      "title": "精细化切片",
+      "title": "核心命令 - 进程与服务",
       "showIndex": true
     },
     {
-      "title": "Document Loader",
+      "title": "核心命令 - 权限与用户",
       "showIndex": true
     },
     {
-      "title": "langchain切片工具",
+      "title": "网络命令 - 通信与传输",
       "showIndex": true
     },
     {
-      "title": "Embedding模型选型",
+      "title": "网络命令 - 端口和防火墙",
       "showIndex": true
     },
     {
-      "title": "创建Embedding模型",
+      "title": "网络命令 - 综合练习",
       "showIndex": true
     },
     {
-      "title": "Milvus环境搭建",
+      "title": "网络命令 - 综合示例",
       "showIndex": true
     },
     {
-      "title": "Milvus DDL",
+      "title": "系统资源 - CPU",
       "showIndex": true
     },
     {
-      "title": "Milvus DML",
+      "title": "系统资源 - 内存和硬盘",
       "showIndex": true
     },
     {
-      "title": "Milvus DQL",
+      "title": "系统资源 - 磁盘IO",
       "showIndex": true
     },
     {
-      "title": "Attu使用技巧",
+      "title": "性能排查 - lsof和dmesg",
       "showIndex": true
     },
     {
-      "title": "分析器",
+      "title": "Shell - 第一个Shell脚本",
       "showIndex": true
     },
     {
-      "title": "全文检索",
+      "title": "Shell - 变量和脚本参数",
       "showIndex": true
     },
     {
-      "title": "创建飞书文档数据集",
+      "title": "Shell - 环境变量和退出码",
       "showIndex": true
     },
     {
-      "title": "VectorStore",
+      "title": "Shell - if语句",
       "showIndex": true
     },
     {
-      "title": "加入业务测试数据",
+      "title": "Shell - for循环",
       "showIndex": true
     },
     {
-      "title": "Bug修复",
+      "title": "Shell - while循环",
       "showIndex": true
     },
     {
-      "title": "LangGraph实现索引流水线",
+      "title": "Shell - 函数入门",
       "showIndex": true
     },
     {
-      "title": "功能优化",
+      "title": "Shell - return返回状态码",
       "showIndex": true
     },
     {
-      "title": "多路召回+融合排序",
+      "title": "Shell - local和返回数据",
       "showIndex": true
     },
     {
-      "title": "LLM Reranker",
+      "title": "Shell - 重定向输出",
       "showIndex": true
     },
     {
-      "title": "封装检索器",
-      "showIndex": true
-    },
-    {
-      "title": "基于检索结果的内容生成",
-      "showIndex": true
-    },
-    {
-      "title": "恢复图片展示",
-      "showIndex": true
-    },
-    {
-      "title": "格式化输出",
-      "showIndex": true
-    },
-    {
-      "title": "质量评估",
-      "showIndex": true
-    },
-    {
-      "title": "Agentic RAG",
-      "showIndex": true
-    },
-    {
-      "title": "飞书消息接口",
-      "showIndex": true
-    },
-    {
-      "title": "飞书卡片消息",
-      "showIndex": true
-    },
-    {
-      "title": "接入Agent到飞书",
-      "showIndex": true
-    },
-    {
-      "title": "阶段总结",
-      "showIndex": true
-    },
-    {
-      "title": "RAG管理系统",
-      "showIndex": true
-    },
-    {
-      "title": "Graph RAG - 从原文到索引",
-      "showIndex": true
-    },
-    {
-      "title": "Graph RAG - 检索与生成",
+      "title": "Shell - awk",
       "showIndex": true
     }
   ]
