@@ -27,7 +27,8 @@
 	"Nacos API和SDK",
 	"远程调用和OpenFeign",
 	"@FeignClient注解",
-	"Feign接口继承"	
+	"Feign接口继承",
+	"OpenFeign拦截器"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -94,6 +95,10 @@
     },
 	{
       "title": "OpenFeign核心注解详解",
+      "showIndex": true
+    },
+	{
+      "title": "OpenFeign拦截器",
       "showIndex": true
     }
   ]
