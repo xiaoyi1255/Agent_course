@@ -28,7 +28,8 @@
 	"远程调用和OpenFeign",
 	"@FeignClient注解",
 	"Feign接口继承",
-	"OpenFeign拦截器"	
+	"OpenFeign拦截器",
+	"OpenFeign集成LoadBalancer"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -99,6 +100,10 @@
     },
 	{
       "title": "OpenFeign拦截器",
+      "showIndex": true
+    },
+	{
+      "title": "OpenFeign与LoadBalancer集成",
       "showIndex": true
     }
   ]
