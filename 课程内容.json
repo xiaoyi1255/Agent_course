@@ -29,7 +29,8 @@
 	"@FeignClient注解",
 	"Feign接口继承",
 	"OpenFeign拦截器",
-	"OpenFeign集成LoadBalancer"	
+	"OpenFeign集成LoadBalancer",
+	"远程读写超时、重试和幂等"	
   ],
   "type": "录播",
   "status": "已上架",
@@ -104,6 +105,10 @@
     },
 	{
       "title": "OpenFeign与LoadBalancer集成",
+      "showIndex": true
+    },
+	{
+      "title": "订单-图书远程调用重构",
       "showIndex": true
     }
   ]
