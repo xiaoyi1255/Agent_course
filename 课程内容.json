@@ -30,7 +30,9 @@
 	"Feign接口继承",
 	"OpenFeign拦截器",
 	"OpenFeign集成LoadBalancer",
-	"远程读写超时、重试和幂等"	
+	"远程读写超时、重试和幂等",
+	"Spring Cloud LoadBalancer",
+	"@LoadBalanced注解"
   ],
   "type": "录播",
   "status": "已上架",
@@ -109,6 +111,10 @@
     },
 	{
       "title": "订单-图书远程调用重构",
+      "showIndex": true
+    },
+	{
+      "title": "Spring Cloud LoadBalancer快速上手",
       "showIndex": true
     }
   ]
