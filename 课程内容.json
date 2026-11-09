@@ -32,7 +32,8 @@
 	"OpenFeign集成LoadBalancer",
 	"远程读写超时、重试和幂等",
 	"Spring Cloud LoadBalancer",
-	"@LoadBalanced注解"
+	"@LoadBalanced注解",
+	"负载均衡算法类型和特性"
   ],
   "type": "录播",
   "status": "已上架",
@@ -115,6 +116,10 @@
     },
 	{
       "title": "Spring Cloud LoadBalancer快速上手",
+      "showIndex": true
+    },
+	{
+      "title": "负载均衡算法与LoadBalancer",
       "showIndex": true
     }
   ]
