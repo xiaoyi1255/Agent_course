@@ -33,7 +33,9 @@
 	"远程读写超时、重试和幂等",
 	"Spring Cloud LoadBalancer",
 	"@LoadBalanced注解",
-	"负载均衡算法类型和特性"
+	"负载均衡算法类型和特性",
+	"自定义负载均衡算法",
+	"平滑加权轮询算法"
   ],
   "type": "录播",
   "status": "已上架",
@@ -120,6 +122,10 @@
     },
 	{
       "title": "负载均衡算法与LoadBalancer",
+      "showIndex": true
+    },
+	{
+      "title": "自定义负载均衡算法",
       "showIndex": true
     }
   ]
