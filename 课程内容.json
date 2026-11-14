@@ -39,7 +39,9 @@
 	"标签化负载均衡",
 	"灰度发布",
 	"Nacos Config",
-	"配置管理"
+	"配置管理",
+	"配置分级模型",
+	"DataId"
   ],
   "type": "录播",
   "status": "已上架",
@@ -138,6 +140,10 @@
     },
 	{
       "title": "Nacos Config集成与配置迁移",
+      "showIndex": true
+    },
+	{
+      "title": "配置分级模型与DataId实战",
       "showIndex": true
     }
   ]
