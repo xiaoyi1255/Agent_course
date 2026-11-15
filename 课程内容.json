@@ -41,7 +41,8 @@
 	"Nacos Config",
 	"配置管理",
 	"配置分级模型",
-	"DataId"
+	"DataId",
+	"配置灰度发布"
   ],
   "type": "录播",
   "status": "已上架",
@@ -144,6 +145,10 @@
     },
 	{
       "title": "配置分级模型与DataId实战",
+      "showIndex": true
+    },
+	{
+      "title": "配置灰度发布实战",
       "showIndex": true
     }
   ]
