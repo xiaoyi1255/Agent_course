@@ -42,7 +42,9 @@
 	"配置管理",
 	"配置分级模型",
 	"DataId",
-	"配置灰度发布"
+	"配置灰度发布",
+	"服务网关",
+	"Spring Cloud Gateway"
   ],
   "type": "录播",
   "status": "已上架",
@@ -149,6 +151,10 @@
     },
 	{
       "title": "配置灰度发布实战",
+      "showIndex": true
+    },
+	{
+      "title": "Gateway快速上手与请求转发",
       "showIndex": true
     }
   ]
