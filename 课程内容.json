@@ -44,7 +44,9 @@
 	"DataId",
 	"配置灰度发布",
 	"服务网关",
-	"Spring Cloud Gateway"
+	"Spring Cloud Gateway",
+	"路由配置",
+	"断言工厂"
   ],
   "type": "录播",
   "status": "已上架",
@@ -155,6 +157,10 @@
     },
 	{
       "title": "Gateway快速上手与请求转发",
+      "showIndex": true
+    },
+	{
+      "title": "路由配置与断言工厂实战",
       "showIndex": true
     }
   ]
