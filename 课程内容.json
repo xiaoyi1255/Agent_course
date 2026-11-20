@@ -1,0 +1,168 @@
+{
+  "title": "Docker",
+  "author": "Sunny",
+  "description": "",
+  "playerPath": "AI大全栈 / 云计算 / Docker",
+  "resourceUrl": "https://gitee.com/dev-edu/docker",
+  "skills": [
+    "Docker镜像与容器概念",
+    "Docker架构原理",
+    "Rocky Linux安装Docker",
+    "配置Docker镜像加速",
+    "docker run命令详解",
+    "镜像拉取与查看",
+    "镜像打标签(tag)",
+    "镜像删除与清理",
+    "镜像导出与导入(save/load)",
+    "容器后台运行与命名",
+    "端口映射(-p)",
+    "环境变量传递(-e)",
+    "交互式运行(-it)",
+    "容器生命周期管理",
+    "容器日志查看(docker logs)",
+    "进入容器(docker exec)",
+    "宿主机与容器文件复制(docker cp)",
+    "容器资源监控(docker stats/top)",
+    "数据卷(Volume)挂载",
+    "绑定挂载(Bind Mount)",
+    "SELinux挂载权限(:z)",
+    "只读挂载(:ro)",
+    "Docker网络模式(bridge/host/none)",
+    "自定义网络与内置DNS",
+    "容器间网络通信",
+    "端口映射DNAT原理",
+    "Dockerfile编写",
+    "镜像分层机制",
+    "FROM/WORKDIR/COPY/RUN指令",
+    "ENV与ARG变量",
+    "CMD与ENTRYPOINT区别",
+    "构建缓存优化",
+    ".dockerignore配置",
+    "多阶段构建(Multi-stage)",
+    "镜像瘦身技巧",
+    "Docker Hub使用",
+    "私有仓库搭建(Registry)",
+    "镜像推送与拉取(push/pull)",
+    "insecure-registries配置",
+    "Harbor企业级仓库",
+    "Docker Compose介绍",
+    "YAML语法",
+    "compose.yaml编写",
+    "Compose服务网络",
+    "Compose数据持久化",
+    ".env环境变量替换",
+    "depends_on与健康检查",
+    "Compose构建镜像",
+    "Compose问题排查"
+],
+  "type": "录播",
+  "status": "已上架",
+  "catalog": [
+    [
+  {
+    "title": "课程导言",
+    "showIndex": true
+  },
+  {
+    "title": "Docker介绍",
+    "showIndex": true
+  },
+  {
+    "title": "Docker架构",
+    "showIndex": true
+  },
+  {
+    "title": "安装Docker",
+    "showIndex": true
+  },
+  {
+    "title": "镜像加速和第一个容器",
+    "showIndex": true
+  },
+  {
+    "title": "镜像 - 镜像的名字",
+    "showIndex": true
+  },
+  {
+    "title": "镜像 - 基本操作",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 运行容器",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 临时容器和容器交互",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 生命周期",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 日志和进入容器",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 复制文件和资源占用",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 清理和练习",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 引子",
+    "showIndex": true
+  },
+  {
+    "title": "数据卷 - 数据持久化的问题",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 数据卷（一）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 数据卷（二）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 绑定挂载（一）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 绑定挂载（二）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 动手练习",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 容器网络介绍",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 三种网络模式（一）",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 三种网络模式（二）",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 自定义网络",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 端口映射的原理",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 动手练习",
+    "showIndex": true
+  }
+]
+  ]
+}
