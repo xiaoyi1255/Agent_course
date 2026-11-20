@@ -47,7 +47,8 @@
 	"Spring Cloud Gateway",
 	"路由配置",
 	"断言工厂",
-	"过滤器工厂"
+	"过滤器工厂",
+	"全局过滤器"
   ],
   "type": "录播",
   "status": "已上架",
@@ -166,6 +167,10 @@
     },
 	{
       "title": "过滤器工厂实战",
+      "showIndex": true
+    },
+	{
+      "title": "自定义全局过滤器实战",
       "showIndex": true
     }
   ]
