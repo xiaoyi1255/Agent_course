@@ -58,111 +58,109 @@
   "type": "录播",
   "status": "已上架",
   "catalog": [
-    [
-      {
-        "title": "课程导言",
-        "showIndex": true
-      },
-      {
-        "title": "Docker介绍",
-        "showIndex": true
-      },
-      {
-        "title": "Docker架构",
-        "showIndex": true
-      },
-      {
-        "title": "安装Docker",
-        "showIndex": true
-      },
-      {
-        "title": "镜像加速和第一个容器",
-        "showIndex": true
-      },
-      {
-        "title": "镜像 - 镜像的名字",
-        "showIndex": true
-      },
-      {
-        "title": "镜像 - 基本操作",
-        "showIndex": true
-      },
-      {
-        "title": "容器 - 运行容器",
-        "showIndex": true
-      },
-      {
-        "title": "容器 - 临时容器和容器交互",
-        "showIndex": true
-      },
-      {
-        "title": "容器 - 生命周期",
-        "showIndex": true
-      },
-      {
-        "title": "容器 - 日志和进入容器",
-        "showIndex": true
-      },
-      {
-        "title": "容器 - 复制文件和资源占用",
-        "showIndex": true
-      },
-      {
-        "title": "容器 - 清理和练习",
-        "showIndex": true
-      },
-      {
-        "title": "数据持久化 - 引子",
-        "showIndex": true
-      },
-      {
-        "title": "数据卷 - 数据持久化的问题",
-        "showIndex": true
-      },
-      {
-        "title": "数据持久化 - 数据卷（一）",
-        "showIndex": true
-      },
-      {
-        "title": "数据持久化 - 数据卷（二）",
-        "showIndex": true
-      },
-      {
-        "title": "数据持久化 - 绑定挂载（一）",
-        "showIndex": true
-      },
-      {
-        "title": "数据持久化 - 绑定挂载（二）",
-        "showIndex": true
-      },
-      {
-        "title": "数据持久化 - 动手练习",
-        "showIndex": true
-      },
-      {
-        "title": "Docker网络 - 容器网络介绍",
-        "showIndex": true
-      },
-      {
-        "title": "Docker网络 - 三种网络模式（一）",
-        "showIndex": true
-      },
-      {
-        "title": "Docker网络 - 三种网络模式（二）",
-        "showIndex": true
-      },
-      {
-        "title": "Docker网络 - 自定义网络",
-        "showIndex": true
-      },
-      {
-        "title": "Docker网络 - 端口映射的原理",
-        "showIndex": true
-      },
-      {
-        "title": "Docker网络 - 动手练习",
-        "showIndex": true
-      }
-    ]
+    {
+      "title": "课程导言",
+      "showIndex": true
+    },
+    {
+      "title": "Docker介绍",
+      "showIndex": true
+    },
+    {
+      "title": "Docker架构",
+      "showIndex": true
+    },
+    {
+      "title": "安装Docker",
+      "showIndex": true
+    },
+    {
+      "title": "镜像加速和第一个容器",
+      "showIndex": true
+    },
+    {
+      "title": "镜像 - 镜像的名字",
+      "showIndex": true
+    },
+    {
+      "title": "镜像 - 基本操作",
+      "showIndex": true
+    },
+    {
+      "title": "容器 - 运行容器",
+      "showIndex": true
+    },
+    {
+      "title": "容器 - 临时容器和容器交互",
+      "showIndex": true
+    },
+    {
+      "title": "容器 - 生命周期",
+      "showIndex": true
+    },
+    {
+      "title": "容器 - 日志和进入容器",
+      "showIndex": true
+    },
+    {
+      "title": "容器 - 复制文件和资源占用",
+      "showIndex": true
+    },
+    {
+      "title": "容器 - 清理和练习",
+      "showIndex": true
+    },
+    {
+      "title": "数据持久化 - 引子",
+      "showIndex": true
+    },
+    {
+      "title": "数据卷 - 数据持久化的问题",
+      "showIndex": true
+    },
+    {
+      "title": "数据持久化 - 数据卷（一）",
+      "showIndex": true
+    },
+    {
+      "title": "数据持久化 - 数据卷（二）",
+      "showIndex": true
+    },
+    {
+      "title": "数据持久化 - 绑定挂载（一）",
+      "showIndex": true
+    },
+    {
+      "title": "数据持久化 - 绑定挂载（二）",
+      "showIndex": true
+    },
+    {
+      "title": "数据持久化 - 动手练习",
+      "showIndex": true
+    },
+    {
+      "title": "Docker网络 - 容器网络介绍",
+      "showIndex": true
+    },
+    {
+      "title": "Docker网络 - 三种网络模式（一）",
+      "showIndex": true
+    },
+    {
+      "title": "Docker网络 - 三种网络模式（二）",
+      "showIndex": true
+    },
+    {
+      "title": "Docker网络 - 自定义网络",
+      "showIndex": true
+    },
+    {
+      "title": "Docker网络 - 端口映射的原理",
+      "showIndex": true
+    },
+    {
+      "title": "Docker网络 - 动手练习",
+      "showIndex": true
+    }
   ]
 }
