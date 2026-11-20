@@ -5,6 +5,7 @@ call_count = 0
 
 
 def process_data(data):
+    global call_count
     result = sum(data)
     # 处理完成后递增计数器
     call_count += 1
