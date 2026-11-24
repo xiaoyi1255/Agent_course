@@ -51,7 +51,8 @@
 	"全局过滤器",
 	"网关异常处理",
 	"消息中间件",
-	"RocketMQ"
+	"RocketMQ",
+	"RocketMQ消息发送方式"
   ],
   "type": "录播",
   "status": "已上架",
@@ -182,6 +183,10 @@
     },
 	{
       "title": "RocketMQ部署与第一个消息",
+      "showIndex": true
+    },
+	{
+      "title": "RocketMQ消息发送方式实战",
       "showIndex": true
     }
   ]
