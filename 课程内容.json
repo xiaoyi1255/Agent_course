@@ -52,7 +52,10 @@
 	"网关异常处理",
 	"消息中间件",
 	"RocketMQ",
-	"RocketMQ消息发送方式"
+	"消息同步发送",
+	"消息异步发送",
+	"消息集群消费",
+	"消息广播消费",
   ],
   "type": "录播",
   "status": "已上架",
@@ -187,6 +190,10 @@
     },
 	{
       "title": "RocketMQ消息发送方式实战",
+      "showIndex": true
+    },
+	{
+      "title": "RocketMQ消息消费方式实战",
       "showIndex": true
     }
   ]
