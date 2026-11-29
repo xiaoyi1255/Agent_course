@@ -56,7 +56,8 @@
 	"消息异步发送",
 	"消息集群消费",
 	"消息广播消费",
-	"延迟消息"
+	"延迟消息",
+	"消息过滤"
   ],
   "type": "录播",
   "status": "已上架",
@@ -199,6 +200,10 @@
     },
 	{
       "title": "RocketMQ延迟消息实战",
+      "showIndex": true
+    },
+	{
+      "title": "RocketMQ消息过滤实战",
       "showIndex": true
     }
   ]
