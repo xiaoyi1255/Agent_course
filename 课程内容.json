@@ -61,7 +61,8 @@
 	"消息重试和死信队列",
 	"分布式事务",
 	"Seata框架",
-	"AT模式"
+	"AT模式",
+	"TCC模式"
   ],
   "type": "录播",
   "status": "已上架",
@@ -216,6 +217,10 @@
     },
 	{
       "title": "Seata框架与AT模式实战",
+      "showIndex": true
+    },
+	{
+      "title": "Seata TCC模式实战",
       "showIndex": true
     }
   ]
