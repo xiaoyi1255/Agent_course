@@ -64,7 +64,9 @@
 	"AT模式",
 	"TCC模式",
 	"RocketMQ事务消息",
-	"分布式事务组合模式"
+	"分布式事务组合模式",
+	"Sentinel",
+	"Sentinel Dashboard"
   ],
   "type": "录播",
   "status": "已上架",
@@ -231,6 +233,10 @@
     },
 	{
       "title": "订单-库存分布式事务实战",
+      "showIndex": true
+    },
+	{
+      "title": "Sentinel Dashboard部署与接入",
       "showIndex": true
     }
   ]
