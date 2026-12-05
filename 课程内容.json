@@ -63,7 +63,8 @@
 	"Seata框架",
 	"AT模式",
 	"TCC模式",
-	"RocketMQ事务消息"
+	"RocketMQ事务消息",
+	"分布式事务组合模式"
   ],
   "type": "录播",
   "status": "已上架",
@@ -226,6 +227,10 @@
     },
 	{
       "title": "RocketMQ事务消息实战",
+      "showIndex": true
+    },
+	{
+      "title": "订单-库存分布式事务实战",
       "showIndex": true
     }
   ]
