@@ -67,7 +67,8 @@
 	"分布式事务组合模式",
 	"Sentinel",
 	"Sentinel Dashboard",
-	"请求限流"
+	"请求限流",
+	"服务降级"
   ],
   "type": "录播",
   "status": "已上架",
@@ -242,6 +243,10 @@
     },
 	{
       "title": "Sentinel请求限流实战",
+      "showIndex": true
+    },
+	{
+      "title": "Sentinel服务降级实战",
       "showIndex": true
     }
   ]
