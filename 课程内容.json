@@ -66,7 +66,8 @@
 	"RocketMQ事务消息",
 	"分布式事务组合模式",
 	"Sentinel",
-	"Sentinel Dashboard"
+	"Sentinel Dashboard",
+	"请求限流"
   ],
   "type": "录播",
   "status": "已上架",
@@ -237,6 +238,10 @@
     },
 	{
       "title": "Sentinel Dashboard部署与接入",
+      "showIndex": true
+    },
+	{
+      "title": "Sentinel请求限流实战",
       "showIndex": true
     }
   ]
