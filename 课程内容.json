@@ -69,7 +69,9 @@
 	"Sentinel Dashboard",
 	"请求限流",
 	"服务降级",
-	"Sentinel集成Nacos"
+	"Sentinel集成Nacos",
+	"Sentinel扩展点",
+	"SPI机制"
   ],
   "type": "录播",
   "status": "已上架",
@@ -252,6 +254,10 @@
     },
 	{
       "title": "Sentinel规则持久化到Nacos",
+      "showIndex": true
+    },
+	{
+      "title": "Sentinel扩展点与SPI机制",
       "showIndex": true
     }
   ]
