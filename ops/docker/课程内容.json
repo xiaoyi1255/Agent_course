@@ -1,0 +1,280 @@
+{
+  "title": "Docker容器化技术",
+  "author": "Sunny",
+  "description": "",
+  "playerPath": "AI大全栈 / 云计算 / Docker容器化技术",
+  "resourceUrl": "https://gitee.com/dev-edu/docker",
+  "skills": [
+    "Docker容器技术",
+    "容器与虚拟机对比",
+    "Docker架构",
+    "Docker Engine",
+    "containerd与runc",
+    "Namespace命名空间",
+    "Cgroups资源控制",
+    "Rocky Linux安装Docker",
+    "镜像加速配置",
+    "Docker服务管理",
+    "Docker Hub镜像仓库",
+    "镜像命名规范",
+    "镜像标签管理",
+    "镜像拉取与查询",
+    "镜像删除与清理",
+    "镜像导入与导出",
+    "docker history镜像分析",
+    "docker inspect详情查询",
+    "容器创建与运行",
+    "容器后台运行",
+    "容器生命周期管理",
+    "容器端口映射",
+    "容器环境变量",
+    "交互式容器",
+    "临时容器",
+    "容器日志查看",
+    "docker exec容器操作",
+    "docker cp文件复制",
+    "docker stats资源监控",
+    "容器与镜像清理",
+    "镜像分层原理",
+    "容器可写层与写时复制",
+    "Volume数据卷管理",
+    "Bind Mount绑定挂载",
+    "tmpfs内存挂载",
+    "只读挂载",
+    "SELinux挂载权限",
+    "容器数据持久化",
+    "Nginx容器化部署",
+    "MySQL数据持久化",
+    "Bridge网络",
+    "Host网络",
+    "None网络",
+    "docker0虚拟网桥",
+    "容器IP与路由分析",
+    "自定义网络",
+    "内置DNS解析",
+    "容器网络隔离",
+    "NAT端口转发",
+    "Dockerfile镜像构建",
+    "Dockerfile常用指令",
+    "FROM与基础镜像",
+    "COPY与RUN指令",
+    "ENV与ARG变量",
+    "CMD与ENTRYPOINT",
+    "镜像构建缓存",
+    "Dockerignore文件过滤",
+    "多阶段构建",
+    "镜像瘦身优化",
+    "Docker Hub镜像推送",
+    "云厂商镜像仓库",
+    "Registry私有仓库",
+    "Harbor镜像仓库",
+    "Docker Compose多容器编排",
+    "Compose YAML配置",
+    "Compose服务管理",
+    "Compose网络与数据卷",
+    "Compose环境变量配置",
+    "Compose健康检查",
+    "Compose服务依赖管理",
+    "Compose项目部署与排错"
+  ],
+  "type": "录播",
+  "status": "已上架",
+  "catalog": [
+  {
+    "title": "课程导言",
+    "showIndex": true
+  },
+  {
+    "title": "Docker介绍",
+    "showIndex": true
+  },
+  {
+    "title": "Docker架构",
+    "showIndex": true
+  },
+  {
+    "title": "安装Docker",
+    "showIndex": true
+  },
+  {
+    "title": "镜像加速和第一个容器",
+    "showIndex": true
+  },
+  {
+    "title": "镜像 - 镜像的名字",
+    "showIndex": true
+  },
+  {
+    "title": "镜像 - 基本操作",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 运行容器",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 临时容器和容器交互",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 生命周期",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 日志和进入容器",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 复制文件和资源占用",
+    "showIndex": true
+  },
+  {
+    "title": "容器 - 清理和练习",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 引子",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 数据卷（一）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 数据卷（二）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 绑定挂载（一）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 绑定挂载（二）",
+    "showIndex": true
+  },
+  {
+    "title": "数据持久化 - 动手练习",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 容器网络介绍",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 三种网络模式（一）",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 三种网络模式（二）",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 自定义网络",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 端口映射的原理",
+    "showIndex": true
+  },
+  {
+    "title": "Docker网络 - 动手练习",
+    "showIndex": true
+  },
+  {
+    "title": "构建镜像 - Dockerfile入门",
+    "showIndex": true
+  },
+  {
+    "title": "构建镜像 - 镜像的分层",
+    "showIndex": true
+  },
+  {
+    "title": "构建镜像 - 常用指令（一）",
+    "showIndex": true
+  },
+  {
+    "title": "构建镜像 - 常用指令（二）",
+    "showIndex": true
+  },
+  {
+    "title": "构建镜像 - 构建缓存和忽略文件",
+    "showIndex": true
+  },
+  {
+    "title": "构建镜像 - 多阶段构建&镜像瘦身",
+    "showIndex": true
+  },
+  {
+    "title": "构建镜像 - 动手练习",
+    "showIndex": true
+  },
+  {
+    "title": "镜像仓库 - 介绍",
+    "showIndex": true
+  },
+  {
+    "title": "镜像仓库 - DockerHub（一）",
+    "showIndex": true
+  },
+  {
+    "title": "镜像仓库 - DockerHub（二）",
+    "showIndex": true
+  },
+  {
+    "title": "镜像仓库 - 阿里云仓库（一）",
+    "showIndex": true
+  },
+  {
+    "title": "镜像仓库 - 阿里云仓库（二）",
+    "showIndex": true
+  },
+  {
+    "title": "镜像仓库 - 本地仓库",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 介绍",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 第一个compose.yaml",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - yaml语法和结构",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 常用配置项和命令",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 服务网络",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 数据持久化",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 环境变量",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 启动顺序和健康检查",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 构建镜像与排错",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 动手练习（一）",
+    "showIndex": true
+  },
+  {
+    "title": "Docker Compose - 动手练习（二）",
+    "showIndex": true
+  }
+]
+}
