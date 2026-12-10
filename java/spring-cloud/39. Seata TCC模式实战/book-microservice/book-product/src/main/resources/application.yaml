@@ -1,0 +1,46 @@
+server:
+  port: 8081    # 默认端口（Nacos配置会覆盖）
+
+spring:
+  application:
+    name: book-product
+  config:
+    import:
+      - optional:nacos:book-product.yml
+      - optional:nacos:common-mybatis.yml?group=DEFAULT_GROUP&refreshEnabled=true
+  cloud:
+    nacos:
+      config:
+        server-addr: 127.0.0.1:8848
+        namespace: ${NACOS_NAMESPACE:dev}    # 默认dev
+        file-extension: yml
+      discovery:
+        server-addr: 127.0.0.1:8848
+        namespace: ${NACOS_NAMESPACE:dev}
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: env,refresh,health
+
+seata:
+  enabled: true
+  application-id: ${spring.application.name}
+  tx-service-group: ${spring.application.name}-tx-group
+  service:
+    vgroup-mapping:
+      book-order-tx-group: default
+      book-product-tx-group: default
+  registry:
+    type: nacos
+    nacos:
+      server-addr: 127.0.0.1:8848
+      namespace: dev
+  config:
+    type: nacos
+    nacos:
+      server-addr: 127.0.0.1:8848
+      namespace: dev
+      group: SEATA_GROUP
