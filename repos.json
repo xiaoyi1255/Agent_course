@@ -1,0 +1,218 @@
+[
+  {
+    "title": "AI Coding",
+    "author": "待定",
+    "repo": "",
+    "category": "agent"
+  },
+  {
+    "title": "Python语言核心精讲",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/python-for-agent",
+    "category": "python",
+    "owner": "dev-edu",
+    "name": "python-for-agent"
+  },
+  {
+    "title": "数据库",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/database",
+    "category": "database",
+    "owner": "dev-edu",
+    "name": "database"
+  },
+  {
+    "title": "Python框架",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/python-framework",
+    "category": "python",
+    "owner": "dev-edu",
+    "name": "python-framework"
+  },
+  {
+    "title": "数据科学工具包",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/data-science-tools",
+    "category": "python",
+    "owner": "dev-edu",
+    "name": "data-science-tools"
+  },
+  {
+    "title": "Agents底层逻辑",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/agent-core",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "agent-core"
+  },
+  {
+    "title": "LangGraph工作流开发",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/langgraph-python",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "langgraph-python"
+  },
+  {
+    "title": "项目:LangGraph实现AI漫剧",
+    "author": "谢杰",
+    "repo": "https://gitee.com/xj89959853/ai-langgraph-comedic-drama",
+    "category": "agent",
+    "owner": "xj89959853",
+    "name": "ai-langgraph-comedic-drama"
+  },
+  {
+    "title": "LangChain + DeepAgent 开发实战",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/langchain-deepagent",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "langchain-deepagent"
+  },
+  {
+    "title": "项目：AI 短视频工作流",
+    "author": "闫虹志",
+    "repo": "https://gitee.com/yingside/ai-video-agent",
+    "category": "agent",
+    "owner": "yingside",
+    "name": "ai-video-agent"
+  },
+  {
+    "title": "Agent观测与评估",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/ai-eval",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "ai-eval"
+  },
+  {
+    "title": "项目: Agent基础设施建设",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/ai-infrastructure",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "ai-infrastructure"
+  },
+  {
+    "title": "项目：飞书知识库RAG系统实战",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/deal_pilot_rag",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "deal_pilot_rag"
+  },
+  {
+    "title": "FDE项目：商机智航-企业数据资产价值重塑",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/deal-pilot",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "deal-pilot"
+  },
+  {
+    "title": "Agent就业指导",
+    "author": "袁进",
+    "repo": "https://gitee.com/dev-edu/ai-interview",
+    "category": "agent",
+    "owner": "dev-edu",
+    "name": "ai-interview"
+  },
+  {
+    "title": "Dify平台实战应用",
+    "author": "待定",
+    "repo": "",
+    "category": "agent"
+  },
+  {
+    "title": "大模型微调实战",
+    "author": "待定",
+    "repo": "",
+    "category": "agent"
+  },
+  {
+    "title": "OAuth2",
+    "author": "郑天民",
+    "repo": "https://gitee.com/dev-edu/oauth2",
+    "category": "java",
+    "owner": "dev-edu",
+    "name": "oauth2"
+  },
+  {
+    "title": "RBAC权限模型",
+    "author": "郑天民",
+    "repo": "https://gitee.com/dev-edu/rbac",
+    "category": "java",
+    "owner": "dev-edu",
+    "name": "rbac"
+  },
+  {
+    "title": "Java语言精讲",
+    "author": "郑天民",
+    "repo": "https://gitee.com/dev-edu/java-basic",
+    "category": "java",
+    "owner": "dev-edu",
+    "name": "java-basic"
+  },
+  {
+    "title": "单体系统和Spring Boot",
+    "author": "郑天民",
+    "repo": "https://gitee.com/dev-edu/spring-boot",
+    "category": "java",
+    "owner": "dev-edu",
+    "name": "spring-boot"
+  },
+  {
+    "title": "Spring Cloud Alibaba 微服务架构",
+    "author": "郑天民",
+    "repo": "https://gitee.com/dev-edu/spring-cloud",
+    "category": "java",
+    "owner": "dev-edu",
+    "name": "spring-cloud"
+  },
+  {
+    "title": "主流中间件与框架",
+    "author": "待定",
+    "repo": "",
+    "category": "java"
+  },
+  {
+    "title": "Linux与运维基础实战",
+    "author": "Sunny",
+    "repo": "https://gitee.com/dev-edu/linux-core",
+    "category": "ops",
+    "owner": "dev-edu",
+    "name": "linux-core"
+  },
+  {
+    "title": "Nginx与应用服务部署",
+    "author": "待定",
+    "repo": "",
+    "category": "ops"
+  },
+  {
+    "title": "Docker容器化技术",
+    "author": "Sunny",
+    "repo": "https://gitee.com/dev-edu/docker",
+    "category": "ops",
+    "owner": "dev-edu",
+    "name": "docker"
+  },
+  {
+    "title": "云平台架构与安全治理",
+    "author": "待定",
+    "repo": "",
+    "category": "ops"
+  },
+  {
+    "title": "监控告警与高可用优化",
+    "author": "待定",
+    "repo": "",
+    "category": "ops"
+  },
+  {
+    "title": "就业指导",
+    "author": "待定",
+    "repo": "",
+    "category": "_other"
+  }
+]

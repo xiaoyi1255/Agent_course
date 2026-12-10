@@ -1,0 +1,20 @@
+# 本地智能体工作数据，不上传
+.workbuddy/
+
+# 凭证与密钥类文件，任何情况下都不进入版本库
+.env
+.env.local
+*.env
+*.pem
+*.key
+*.p12
+id_rsa*
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# subtree 暂存（构建期临时目录）
+.subtree_src/
